@@ -1,0 +1,4497 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header{
+    position: relative;
+    overflow: hidden;
+    background:url("../img/bg.png") center/cover no-repeat;
+}
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: auto;
+    display: flex;
+    gap: 0vw;
+    align-items: center;
+    padding: 0vw 8vw;
+    justify-content: space-between;
+}
+#Monks{
+    width: 15vw;
+    height: 10vw;
+}
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.365vw;
+    height: 100%;
+    padding-right: 0px;
+    font-size: 2rem;
+    padding: 0vw 0vw;
+    justify-content: space-between;
+}
+.nav2{
+    align-items: baseline;
+    display: flex;
+    gap: 2.813rem;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2.813rem;
+    height: 100%;
+}
+.nav-links a {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    color: white;
+    text-decoration: underline;
+    text-underline-offset: 0.5vw;
+    font-size: 0.955rem;
+    font-weight: 500;
+    font-family: 'Manrope', sans-serif;
+}
+.btn{
+    background-color: #0f0b0c;
+    color: white;
+    height: 3.656vw;
+    width: 8.427vw;
+    border: 1px solid #7A38FC;
+    border-radius: 10px;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin: 0vw;
+}
+.btn:hover{
+    background-color: #7A38FC;
+}
+.parts{
+    display: flex;
+    width: 100vw;
+    margin: 0vw 0vw;
+    height: 100%;
+    padding: 0vw 8vw 5vw 8vw;
+}
+.left-card{
+    justify-content: center;
+    align-items: center;
+    margin: 14vw 0vw 0vw 0vw;
+    width: auto;
+    height: 100%;
+    display: grid;
+}
+.titleh2{
+    color: white;
+    display: block;
+    font-size: 1.1rem;
+    width: 22.719vw;
+    height: 1.51vw;
+    font-weight: bold;
+    font-family: 'Manrope', sans-serif;
+}
+.titleh1{
+    color: white;
+    font-size: 3.8rem;
+    width: 40.719vw;
+    height: 7.292vw;
+    font-family: 'Clash Display', sans-serif;
+    font-weight: 600;
+    margin: 1vw 0vw;
+}
+.para1{
+    color: #DBDADB;
+    width: 50.563vw;
+    height: 4.063vw;
+    font-size: 0.925rem;
+    font-family: 'Manrope', sans-serif;
+    margin: 4vw 0vw;
+    line-height: 160%;
+    font-weight: 500;
+}
+.btn1{
+    margin: 0vw 0vw;
+    width: 30.396vw;
+    height: 2.813vw;
+}
+#b1{
+    background-color: #7A38FC;
+    color: white;
+    height: 3.813vw;
+    width: 10.5vw;
+    border: 1px solid #7A38FC;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+#b2{
+    background-color: #0f0b0c;
+    color: white;
+    height: 3.813vw;
+    width: 11.5vw;
+    border: 1px solid #7A38FC;
+    border-radius: 10px;
+    margin-left: 1.302vw;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 0.965rem;
+}
+#b2:hover{
+    background-color: #7A38FC;
+}
+.right-card img{
+    width: 100%;
+    height: 100%;
+    margin: 7vw 0vw 0vw 0vw;
+}
+.vector01{
+    margin: 0vw;
+}
+.vector01 img{
+    margin: 0vw 20vw;
+    display: none;
+}
+
+.logos{
+    background-color: #FFF5D9;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 3vw 0vw 3vw 1vw;
+    gap: 0vw;
+    justify-content: space-between;
+}
+.logo1{
+    width: 10vw;
+    height: 1.25vw;
+    padding: 0vw;
+}
+.logo2{
+    width: 9.74vw;
+    height: 2.083vw;
+}
+.logo3{
+    width: 9.74vw;
+    height: 2.083vw;
+}
+.logo4{
+    width: 8.229vw;
+    height: 2.083vw;
+}
+.logo5{
+    width: 8.073vw;
+    height: 2.083vw;
+}
+.logo6{
+    width: 9.479vw;
+    height: 2.083vw;
+}
+#logo_second{
+    width: 13vw;
+}
+/* section3 */
+.About-the-event{
+    width: 100%;
+    height: 100%;
+    margin: 7vw 0vw;
+}
+.content{
+    display: flex;
+    height: 2.854vw;
+    margin: 0vw 0vw 0vw 7vw;
+    justify-content: space-between;
+}
+.content h1{
+    width: 35.74vw;
+    height: 8.656vw;
+    font-size: 3rem;
+    font-family: 'Clash Display', sans-serif;
+    font-weight: 600;
+}
+.content p{
+    width: 50.854vw;
+    height: 4.063vw;
+    font-size: 1rem;
+    font-family: 'Manrope', sans-serif;
+}
+.content p span {
+    color: #7A38FC;
+}
+.photos{
+    display: flex;
+    width: 85.938vw;
+    height: 100%;
+    margin: 5vw 7vw;
+    justify-content: space-between;
+}
+.photo1 img{
+    width: 100%;
+    height: 100%;
+}
+.photo2 img{
+    width: 100%;
+    height: 100%;
+}
+.photo3 img{
+    width: 100%;
+    height: 100%;
+}
+.i1 img{
+    width: 6.357vw;
+    height: 5.628vw;
+}
+.i2{
+    margin-left: 93%;
+    margin-top: -180px;
+}
+.i2 img{
+    width: 5.982vw;
+    height: 8.339vw;
+}
+/* section4 */
+.event-boasts{
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background:url("../img/bg.png") center/cover no-repeat;
+    height: 50vw;
+}
+.content1{
+    display: flex;
+    width: 100%;
+    height: 32.031vw;
+}
+.pic{
+    width: 20.25vw;
+    height: 38.031vw;
+}
+.img1 img{
+    width: 22.25vw;
+    height: 43.031vw;
+    margin: 0vw 9vw;
+}
+.imageee{
+    margin-top: -100px;
+}
+.imageee img{
+    margin-left: 90px;
+    margin-top: -100px;
+}
+.event-details{
+    width: 23.438vw;
+    height: 20.521vw;
+    margin: 10vw 0vw 0vw 14vw;
+}
+.details1{
+    width: 30.719vw;
+    height: 15.073vw;
+}
+.details1 h2{
+    color: white;
+    width: 32.042vw;
+    height: 7.969vw;
+    font-family: 'Clash Display', sans-serif;
+    font-weight: 600;
+    font-size: 2.85rem;
+}
+.details1 p{
+    color: #bbb8b8;
+    width: 33.719vw;
+    height: 4.063vw;
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+    line-height: 24px;
+    margin: 5vw 0vw;
+}
+.details2{
+    display: flex;
+    width: 30.719vw;
+    height: 15.073vw;
+    margin-top: 6vw;
+}
+.p1 h6{
+    color: white;
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    text-underline-offset: 0.5vw;
+    text-decoration-color: #bbb8b8;
+}
+.p1 p b{
+    color: white;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+.p1 p{
+    color: grey;
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+}
+.p2{
+    margin-left: 2vw;
+}
+.p2 h6{
+    color: white;
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.225rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    text-underline-offset: 0.5vw;
+    text-decoration-color: #bbb8b8;
+    width: 14vw;
+}
+.p2 p b{
+    color: white;
+    font-family: 'Manrope', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+.p2 p{
+    color: grey;
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+}
+.img2 img{
+    width: 22.25vw;
+    height: 43.031vw;
+    margin: 7vw 9vw;
+}
+/* section5 */
+.meet-the-speakers{
+    background-color: #FFF5D9;
+    width: 100%;
+    height: 100%;
+}
+.speakers{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    /* padding-top: 4.87vw; */
+    padding: 5vw 7vw;
+    justify-content: space-between;
+}
+.incredible{
+    display: flex;
+    width: 60.375vw;
+    height: 5.313vw;
+    margin-left: 0vw;
+}
+.incredible h2{
+    font-family: 'Clash Display', sans-serif;
+    font-size: 3rem;
+    font-weight: 600;
+}
+.incredible img{
+    width: 3.607vw;
+    height: 3.817vw;
+    margin: 2.5vw 0vw;
+}
+.view_all_speakers{
+    width: auto;
+    height: auto;
+}
+.incredible span{
+    text-decoration: underline;
+    text-decoration-color: #FEBF00;
+    text-underline-offset: 0.6vw;
+}
+#view{
+    background-color: #7A38FC;
+    color: white;
+    border: 1px solid #7A38FC;
+    border-radius: 10px;
+    height: 4.813vw;
+    width: 14vw;
+    /* margin-left: 8.221vw;
+    margin-top: 1.623vw; */
+    cursor: pointer;
+    font-size: 1rem;
+}
+#view:hover{
+    color: #7A38FC;
+    background-color: white;
+}
+.speakers-images{
+    display: flex;
+    margin-top: 0px;
+    width: 100%;
+    height: auto;
+    padding-left: 0px;
+    gap: 0px;
+    justify-content: space-between;
+    padding: 0vw 7vw 5vw 7vw;
+}
+/* section6 */
+.browse-all-schedules{
+    width: 100%;
+    height: 100%;
+    padding: 5vw 0vw 4vw 0vw;
+}
+.schedules-titles{
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    display: grid;
+    gap: 1vw;
+}
+.schedules-titles h2{
+    font-family: 'Clash Display', sans-serif;
+    font-size: 3rem;
+    font-weight: 600;
+    width: 100%;
+    height: auto;
+    /* margin: 2vw 25vw; */
+    text-align: center;
+}
+.schedules-titles p{
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+    width: 100%;
+    height: auto;
+    color: #3F3C3D;
+    margin: 0vw;
+    text-align: center;
+}
+.schedules-titles img{
+    width: 80.938vw;
+    /* height: 4.857vw; */
+    margin-left: 10.552vw;
+    margin-top: -15.464vw;
+}
+.schedule-content{
+    width: 100%;
+    height: 100%;
+    padding: 2vw 0vw 0vw 0vw;
+}
+.calendar{
+    display: flex;
+    width: 80.938vw;
+    height: 6vw;
+    background-color: #0F0B0C;
+    border-radius: 15px;
+    /* margin-left: 10.958vw; */
+    /* margin-top: 8.494vw; */
+    padding-top: 2.435vw;
+    justify-self: center;
+    justify-content: center;
+    padding: 2vw 2vw;
+}
+.calendar img{
+    width: 1.8vw;
+    height: 1.8vw;
+    margin-left: 0vw;
+    /* margin-top: 0.244vw;*/
+}
+#day1{
+    color: white;
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-left: 0.812vw;
+    width: 6vw;
+}
+#sun{
+    color: white;
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-left: 0vw;
+    width: 30vw;
+}
+#innovation{
+    color: white;
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin: 0vw 0vw 0vw 18vw;
+}
+/* innovation */
+.innovation{
+    background-color: #FFF5D9;
+    width: 80.938vw;
+    /* height: 12.698vw; */
+    border-radius: 15px;
+    margin: 2vw 0vw;
+    justify-self: center;
+}
+.digital-innovation{
+    display: flex;
+    gap: 15px;
+    padding: 1.3vw;
+}
+.digital-innovation img{
+    width: 13.875vw;
+}
+.innovate{
+    display: flex;
+    justify-content: space-between;
+}
+.innovation-content{
+    width: 100%;
+}
+#future{
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+#time{
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+#make{
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+    line-height: 28px;
+    margin-left: 0.244vw;
+}
+#digital{
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.9rem;
+    color: #3F3C3D;
+    line-height: 160%;
+    margin: 2vw 0vw;
+    width: 100%;
+}
+/* Trends AI and machine learning  */
+.Trends-ai-ml{
+    background-color: #EBE1FF;
+    width: 80.938vw;
+    /* height: 12.698vw; */
+    border-radius: 15px;
+    margin: 2vw 0vw;
+    justify-self: center;
+}
+.ml-image{
+    display: flex;
+    gap: 15px;
+    padding: 1.3vw;
+}
+.ml-image img{
+    width: 13.875vw;
+}
+.ml{
+    display: flex;
+    justify-content: space-between;
+}
+.ml-content{
+    width: 100%;
+}
+#trends{
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+#time{
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+#david{
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+    line-height: 27px;
+    margin-left: 3px;
+}
+#ai-ml{
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.915rem;
+    color: #3F3C3D;
+    line-height: 160%;
+    margin: 2vw 0vw;
+}
+/* lunch time */
+.lunch-time{
+    background-color: #F3F3F3;
+    width: 80.938vw;
+    /* height: 8.698vw; */
+    border-radius: 15px;
+    margin: 2vw 0vw;
+    justify-self: center;
+    padding: 2vw;
+}
+#lunch{
+    color: #0F0B0C;
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 500;
+    /* margin-left: 350px; */
+    padding-top: 0vw;
+    text-align: center;
+}
+#timing{
+    color: #0F0B0C;
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin-left: 0vw;
+    text-align: center;
+}
+/* Digital marketing */
+.digital-marketing{
+    background-color: #E3F0FB;
+    width: 80.938vw;
+    /* height: 12.698vw; */
+    border-radius: 15px;
+    margin: 2vw 0vw;
+    justify-self: center;
+}
+.dg-image{
+    display: flex;
+    gap: 15px;
+    padding: 1.3vw;
+}
+.dg-image img{
+    width: 13.875vw;
+}
+.dg{
+    display: flex;
+    justify-content: space-between;
+}
+.dg-content{
+    width: 100%;
+}
+#marketing{
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+#market-time{
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+#jenifer{
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+    line-height: 25px;
+}
+#dgmk{
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.9rem;
+    color: #3F3C3D;
+    line-height: 160%;
+    margin: 2vw 0vw;
+}
+/* Introduction to blockchain */
+.intro-to-blockchain{
+    background-color: #FEEAE4;
+    width: 80.938vw;
+    /* height: 12.698vw; */
+    border-radius: 15px;
+    margin: 2vw 0vw;
+    justify-self: center;
+}
+.bk-image{
+    display: flex;
+    gap: 15px;
+    padding: 1.3vw;
+}
+.bk-image img{
+    width: 13.875vw;
+}
+.bk{
+    display: flex;
+    justify-content: space-between;
+}
+.bk-content{
+    width: 100%;
+}
+#blockchain{
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+#blockchain-time{
+    font-family: 'Clash Display', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+#emily{
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+    line-height: 25px;
+}
+#bkcn{
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.93rem;
+    color: #3F3C3D;
+    line-height: 160%;
+    margin: 2vw 0vw;
+}
+/* See all schedule */
+.see-all{
+    width: 100%;
+    height: auto;
+    text-align: center;
+    margin: 5vw 0vw 0vw 0vw;
+}
+#see-all{
+    background-color: #7A38FC;
+    color: white;
+    height: 4.813vw;
+    width: 14vw;
+    border: 1px solid #7A38FC;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 19px;
+}
+#see-all:hover{
+    color: #7A38FC;
+    background-color: white;
+}
+/* Monk Events */
+.Monk-Events{
+    background-color: #FFF5D9;
+    width: 100%;
+    height: 100%;
+    margin: 0vw;
+}
+.me-content{
+    display: flex;
+    /* gap: 15.422vw; */
+    padding: 5vw 8vw 0vw 8vw;
+    justify-content: space-between;
+}
+#me{
+    font-family: 'Clash Display', sans-serif;
+    font-size: 2.8rem;
+    font-weight: 550;
+    line-height: 110%;
+    letter-spacing: 2%;
+}
+#insta{
+    border-radius: 10px;
+    background-color: #FFF5D9;
+    width: 14.417vw;
+    height: 3.813vw;
+    color: black;
+    font-family: 'Manrope', sans-serif; 
+    font-weight: 600;
+    margin-left: 20.597vw;
+    border: 1px solid #0F0B0C;
+    cursor: pointer;
+}
+#insta:hover{
+    color: white;
+    background-color: black;
+}
+.me-image{
+    width: 100%;
+    height: 100%;
+    /* text-align: center; */
+    display: flex;
+    justify-content: space-between;
+    padding: 5vw 8vw;
+}
+#reel1{
+    width: 19.063vw;
+    height: 34.417vw;
+    margin: 0vw;
+}
+#reel2{
+    width: 19.063vw;
+    height: 34.417vw;
+    margin: 0vw;
+}
+#reel3{
+    width: 19.063vw;
+    height: 34.417vw;
+    margin: 0vw;
+}
+#reel4{
+    width: 19.063vw;
+    height: 34.417vw;
+    margin: 0vw;
+}
+/* check our gallery */
+.check-our-gallery{
+    width: 100%;
+    height: 100vw;
+    padding-top: 4.688vw;
+}
+#check{
+    font-family: 'Clash Display', sans-serif;
+    font-weight: 600;
+    font-size: 3rem;
+    text-align: center;
+}
+#team{
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+    margin-top: 10px;
+    line-height: 160%;
+    color: #3F3C3D;
+    text-align: center;
+}
+.gallery-content{
+    display: grid;
+    gap: 1vw;
+}
+.gallery-img{
+    width: 100%;
+    height: 51.771vw;
+    display: flex;
+    justify-content: space-between;
+    padding: 3vw 11vw;
+}
+#Frame1{
+    width: 18.63vw;
+    height: 65.771vw;
+    margin: 0vw;
+    padding-top: 0vw;
+}
+#Frame2{
+    width: 18.63vw;
+    height: 58.135vw;
+    margin: 0vw;
+    margin-bottom: 0vw;
+}
+#Frame3{
+    width: 18.063vw;
+    height: 65.771vw;
+    margin: 0vw;
+    padding-top: 0vw;
+}
+#Frame4{
+    width: 18.063vw;
+    height: 60.854vw;
+    margin: 0vw;
+    margin-bottom: 0vw;
+}
+#view-all-gallery{
+    background-color: #7A38FC;
+    color: white;
+    height: 3.813vw;
+    width: 12vw;
+    border: 1px solid #7A38FC;
+    border-radius: 10px;
+    margin-top: 22vw;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 160%;
+}
+.viewallgallery{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#view-all-gallery:hover{
+    color: #7A38FC;
+    background-color: white;
+}
+/* tech achievement */
+.tech-achievement{
+    width: 100%;
+    height: 24.479vw;
+    margin: 0px;
+}
+.ta{
+    width: 81vw;
+    height: 21.146vw;
+    position: relative;
+    background: url(../img/bg2.png) center / cover no-repeat;
+    border-radius: 10px;
+    /* margin-left: 115px; */
+    display: flex;
+    justify-self: center;
+}
+#join{
+    font-family: 'Clash Display', sans-serif;
+    font-weight: 600;
+    font-size: 2.1rem;
+    color: white;
+    margin-left: 50px;
+    margin-top: 45px;
+    line-height: 110%;
+    letter-spacing: 2%;
+}
+#achieve{
+    color: white;
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.85rem;
+    line-height: 160%;
+    margin-left: 50px;
+    margin-top: 12px;
+    color: #DBDADB;
+}
+#buy-tickets{
+    background-color: #FEBF00;
+    color: black;
+    height: 3.9vw;
+    width: 9.883vw;
+    border: 1px solid #FEBF00;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 160%;
+    margin-top: 30px;
+    margin-left: 45px;
+}
+.ta img{
+    width: 19.521vw;
+    height: 31.479vw;
+    position: absolute;
+    margin-top: -10vw;
+    margin-left: 59.253vw;
+}
+/* footer */
+.footer{
+    position: relative;
+    overflow: hidden;
+    background: url(../img/bg3.png) center / cover no-repeat;
+    height: 100%;
+    padding: 4vw 0vw;
+}
+.footer-content{
+    text-align: center;
+}
+.bg-shape img{
+    margin-top: 0px;
+    width: 70%;
+}
+#news{
+    color: white;
+    font-family: 'Clash Display', sans-serif;
+    font-weight: 600;
+    font-size: 2.875rem;
+    line-height: 110%;
+    letter-spacing: 2%;
+    margin-top: -150px;
+}
+#info{
+    color: #DBDADB;
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.9rem;
+    line-height: 160%;
+    margin-top: 10px;
+}
+.email-button{
+    margin-top: 40px;
+}
+#email{
+    width: 29.521vw;
+    height: 3.817vw;
+    border-radius: 8px;
+    border: 1px solid white;
+}
+#subscribe{
+    width: 8.463vw;
+    height: 3.813vw;
+    background-color: #7A38FC;
+    color: white;
+    border-radius: 8px;
+    border: 1px solid #7A38FC;
+    margin-left: 10px;
+    cursor: pointer;
+}
+#subscribe:hover{
+    color: #7A38FC;
+    background-color: white;
+}
+.eventive{
+    display: flex;
+    /* gap: 8.117vw; */
+    margin: 2vw 5vw 1vw 5vw;
+    justify-content: space-between;
+    padding: 0vw 3vw;
+}
+#event{
+    color: white;
+    font-family: 'Clash Display', sans-serif;
+    font-weight: 600;
+    line-height: 110%;
+    letter-spacing: -1%;
+    font-size: 1.5rem;
+    margin-top: 9px;
+}
+.events{
+    display: flex;
+    margin-top: 10px;
+    gap: 30px;
+}
+.events a{
+    color: white;
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.825rem;
+    line-height: 160%;
+    text-decoration: underline;
+    text-underline-offset: 0.3vw;
+}
+.events a:hover{
+    color: #7A38FC;
+}
+.icons{
+    display: flex;
+    gap: 0.7vw;
+}
+.icons img{
+    width: 3vw;
+    height: 3vw;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.icons img:hover{
+    background-color: #7A38FC;
+}
+#line img{
+    width: 83.5vw;
+    height: 0.15vw;
+    margin: 0vw 8vw;
+}
+.copyright{
+    display: flex;
+    /* margin: 1vw 5vw; */
+    /* gap: 46.117vw; */
+    justify-content: space-between;
+    padding: 1vw 8vw;
+}
+#copy{
+    color: #DBDADB;
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.9rem;
+    line-height: 160%;
+}
+.links{
+    display: flex;
+    gap: 32px;
+}
+a{
+    color: #DBDADB;
+    text-decoration: underline;
+    text-underline-offset: 0.2vw;
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.925rem;
+    line-height: 160%;
+}
+
+/* responsive desktop view*/
+@media (min-width:1025px) and (max-width:1280px){
+    .header{
+        position: relative;
+        overflow: hidden;
+        background:url("../img/bg.png") center/cover no-repeat;
+    }
+    .navbar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 5.99vw;
+        display: flex;
+        gap: 0vw;
+        align-items: center;
+        padding: 7vw 7vw 0vw 7vw;
+        justify-content: space-between;
+    }
+    .nav2{
+        display: flex;
+        align-items: baseline;
+        gap: 13vw;
+    }
+    .nav-logo {
+        display: flex;
+        align-items: center;
+        gap: 0.683vw;
+        height: 100%;
+        font-size: 1.125rem;
+        padding: 0vw 0vw;
+    }
+    .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 3.39vw;
+        height: 100%;
+    }
+    .nav-links a {
+        display: flex;
+        align-items: center;
+        height: 100%;
+        color: white;
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+        font-size: 1rem;
+        font-weight: 500;
+        font-family: 'Manrope', sans-serif;
+    }
+    .btn{
+        background-color: #0f0b0c;
+        color: white;
+        height: 4.256vw;
+        width: 11.427vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        font-family: 'Manrope', sans-serif;
+        font-weight: 600;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        margin: 0vw 0vw;
+    }
+    .btn:hover{
+        background-color: #7A38FC;
+    }
+    .parts{
+        display: flex;
+        width: 90vw;
+        margin: 12vw 0vw 0vw 7vw;
+        height: 100%;
+        padding: 0vw 4vw 0vw 0vw;
+        gap: 0vw;
+        justify-content: space-between;
+    }
+    .left-card{
+        justify-content: center;
+        align-items: center;
+        margin: 0vw 0vw;
+        width: auto;
+        height: 100%;
+        display: flow;
+        gap: 0vw;
+    }
+    .titleh2{
+        color: white;
+        display: block;
+        font-size: 1rem;
+        width: auto;
+        height: 0%;
+        font-weight: bold;
+        font-family: 'Manrope', sans-serif;
+    }
+    .titleh1{
+        color: white;
+        font-size: 3rem;
+        width: 37vw;
+        height: 0%;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        margin: 0vw 0vw;
+    }
+    .para1{
+        color: white;
+        width: auto;
+        height: 0%;
+        font-size: 1rem;
+        font-family: 'Manrope', sans-serif;
+        margin: 0vw 0vw;
+        line-height: 160%;
+        font-weight: 500;
+    }
+    .btn1{
+        margin-top: 30px;
+        width: 30.396vw;
+        height: 2.813vw;
+    }
+    #b1{
+        background-color: #7A38FC;
+        color: white;
+        height: 4.813vw;
+        width: 12vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        font-size: 1rem;
+    }
+    #b2{
+        background-color: #0f0b0c;
+        color: white;
+        height: 4.813vw;
+        width: 13vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        margin: 0vw 2vw;
+        cursor: pointer;
+        font-size: 1rem;
+    }
+    #b2:hover{
+        background-color: #7A38FC;
+    }
+    .right-card img{
+        width: 100%;
+        height: 35.688vw;
+        margin: 0vw 0vw 0vw 0vw;
+        padding: 0vw;
+    }
+    .vector01{
+        margin: 0vw;
+    }
+    .vector01 img{
+        margin: 0vw;
+        display: none;
+    }
+    
+
+    .logos{
+        background-color: #FFF5D9;
+        display: flex;
+        width: 100%;
+        height: 8.875vw;
+        padding: 3vw 0vw 3vw 1vw;
+        gap: 0px;
+        justify-content: space-around;
+    }
+    .logo1{
+        width: 10vw;
+        height: 1.25vw;
+        padding-top: 10px;
+        padding-left: 10px;
+    }
+    .logo2{
+        width: 9.74vw;
+        height: 2.083vw;
+    }
+    .logo3{
+        width: 9.74vw;
+        height: 2.083vw;
+    }
+    .logo4{
+        width: 8.229vw;
+        height: 2.083vw;
+    }
+    .logo5{
+        width: 8.073vw;
+        height: 2.083vw;
+    }
+    .logo6{
+        width: 9.479vw;
+        height: 2.083vw;
+    }
+    #logo_second{
+        width: 9vw;
+    }
+    /* section3 */
+    .About-the-event{
+        width: 100%;
+        height: 38.75vw;
+        margin: 5vw 0vw;
+    }
+    .content{
+        display: flex;
+        height: auto;
+        margin: 0vw;
+        justify-content: space-between;
+        padding: 0vw 5vw;
+    }
+    .content h1{
+        width: 35.74vw;
+        height: auto;
+        font-size: 2.855rem;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        margin: 0vw;
+    }
+    .content p{
+        width: 50.854vw;
+        height: auto;
+        font-size: 0.855rem;
+        font-family: 'Manrope', sans-serif;
+        margin: 0vw 0vw;
+    }
+    .content p span {
+        color: #7A38FC;
+    }
+    .photos{
+        display: flex;
+        width: 100%;
+        height: 100%;
+        margin: 0vw 0vw;
+        padding: 5vw;
+    }
+    .photo1 img{
+        width: 37.688vw;
+        height: 100%;
+    }
+    .photo2 img{
+        width: 21.167vw;
+        height: 100%;
+        margin: 0vw 0vw;
+    }
+    .photo3 img{
+        width: 21.167vw;
+        height: 100%;
+        margin: 0vw 0vw;
+    }
+    .i1 img{
+        width: 4.357vw;
+        height: 100%;
+        margin: 3vw 0vw 0vw 0vw;
+    }
+    .i2{
+        margin-left: 94.5%;
+        margin-top: -13.659vw;
+    }
+    .i2 img{
+        width: 4.982vw;
+        height: 7.339vw;
+    }
+    /* section4 */
+    .event-boasts{
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+        background:url("../img/bg.png") center/cover no-repeat;
+        height: 100%;
+    }
+    .content1{
+        display: flex;
+        width: 100%;
+        height: 100%;
+    }
+    .pic{
+        width: 20.25vw;
+        height: 38.031vw;
+    }
+    .img1 img{
+        width: 22.25vw;
+        height: 43.031vw;
+        margin: 0vw 0vw 0vw 5vw;
+    }
+    .imageee{
+        margin: -9.756vw;
+        display: none;
+    }
+    .imageee img{
+        margin: 0vw 0vw;
+    }
+    .event-details{
+        width: auto;
+        height: auto;
+        margin: 15vw 10vw;
+        display: grid;
+    }
+    .details1{
+        width: 30.719vw;
+        height: 15.073vw;
+        display: grid;
+        gap: 10vw;
+    }
+    .details1 h2{
+        color: white;
+        width: 45.042vw;
+        height: 7.969vw;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        font-size: 3rem;
+    }
+    .details1 p{
+        color: #bbb8b8;
+        width: 45.719vw;
+        height: 4.063vw;
+        font-family: 'Manrope', sans-serif;
+        font-size: 1rem;
+        line-height: 24px;
+        margin: 0vw;
+    }
+    .details2{
+        display: flex;
+        width: 30.719vw;
+        height: 15.073vw;
+        margin: 0vw;
+    }
+    .p1 h6{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.25rem;
+        font-weight: 400;
+        margin: 0vw 0vw 2vw 0vw;
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+        text-decoration-color: #bbb8b8;
+        width: 14vw;
+    }
+    .p1 p b{
+        color: white;
+        font-family: 'Manrope', sans-serif;
+        font-weight: 600;
+        font-size: 0.985rem;
+    }
+    .p1 p{
+        color: grey;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.895rem;
+    }
+    .p2{
+        margin: 0vw 4vw;
+    }
+    .p2 h6{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.275rem;
+        font-weight: 400;
+        margin: 0vw 0vw 2vw 0vw;
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+        text-decoration-color: #bbb8b8;
+        width: 20vw;
+    }
+    .p2 p b{
+        color: white;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.985rem;
+        font-weight: 600;
+    }
+    .p2 p{
+        color: grey;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.895rem;
+    }
+    .img2 img{
+        width: 22.25vw;
+        height: 43.031vw;
+        margin: 41vw 0vw 0vw 0vw;
+    }
+    /* section5 */
+    .meet-the-speakers{
+        background-color: #FFF5D9;
+        width: 100%;
+        height: 45.906vw;
+    }
+    .speakers{
+        display: flex;
+        width: 100%;
+        height: auto;
+        /* padding-top: 4.87vw; */
+        /* padding: 5vw 7vw; */
+        justify-content: space-between;
+        padding: 5vw 14vw 2vw 7vw;
+    }
+    .incredible{
+        display: flex;
+        width: auto;
+        height: auto;
+        margin-left: 0vw;
+    }
+    .incredible h2{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 3rem;
+        font-weight: 600;
+    }
+    .incredible img{
+        width: 3.607vw;
+        height: 3.817vw;
+        margin-top: 4.029vw;
+        margin-left: -0.893vw;
+    }
+    .view_all_speakers{
+        width: 9.427vw;
+        height: 2.813vw;
+    }
+    .incredible span{
+        text-decoration: underline;
+        text-decoration-color: #FEBF00;
+        text-underline-offset: 0.6vw;
+    }
+    #view{
+        background-color: #7A38FC;
+        color: white;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        height: 4.813vw;
+        width: 16vw;
+        /* margin-left: 11.221vw;
+        margin-top: 1.623vw; */
+        cursor: pointer;
+        font-size: 1rem;
+    }
+    #view:hover{
+        color: #7A38FC;
+        background-color: white;
+    }
+    .speakers-images{
+        display: flex;
+        /* margin-top: 150px; */
+        width: 100%;
+        height: 22.927vw;
+        padding-left: 5.933vw;
+        gap: 0vw;
+        justify-content: space-between;
+        padding: 0vw 7vw;
+    }
+    /* section6 */
+    .browse-all-schedules{
+        width: 100%;
+        height: 100%;
+        padding: 5vw 0vw 5vw 0vw;
+    }
+    .schedules-titles{
+        justify-content: center;
+        align-items: center;
+        width: auto;
+        height: auto;
+    }
+    .schedules-titles h2{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 3.2rem;
+        font-weight: 600;
+        width: auto;
+        height: auto;
+        margin: 0vw;
+    }
+    .schedules-titles p{
+        font-family: 'Manrope', sans-serif;
+        font-size: 1.155rem;
+        width: auto;
+        height: 100%;
+        color: #3F3C3D;
+        margin: 0vw;
+    }
+    .schedules-titles img{
+        width: 80.938vw;
+        /* height: 4.857vw; */
+        margin-left: 10.552vw;
+        margin-top: -10.464vw;
+    }
+    .schedule-content{
+        width: 100%;
+        height: 100%;
+        padding: 4vw 7vw 0vw 7vw;
+        display: grid;
+        gap: 2vw;
+    }
+    .calendar{
+        display: flex;
+        width: 100%;
+        height: 7vw;
+        background-color: #0F0B0C;
+        border-radius: 15px;
+        margin:0vw;
+        padding:2vw;
+        justify-self: center;
+        justify-content: space-between;
+    }
+    .calendar img{
+        width: 2.367vw;
+        height: 2.367vw;
+        margin-left: 0vw;
+        margin-top: 0vw;
+    }
+    #day1{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.4rem;
+        font-weight: 400;
+        margin-left: 0.812vw;
+        width: 6vw;
+    }
+    #sun{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.4rem;
+        font-weight: 400;
+        margin-left: 1.623vw;
+        width: 30vw;
+    }
+    #innovation{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.4rem;
+        font-weight: 400;
+        margin: 0vw 0vw 0vw 15vw;
+    }
+    /* innovation */
+    .innovation{
+        background-color: #FFF5D9;
+        width: 100%;
+        height: 100%;
+        border-radius: 15px;
+        margin:0vw;
+        padding:2vw;
+        justify-self: center;
+        justify-content: space-between;
+    }
+    .digital-innovation{
+        display: flex;
+        gap: 15px;
+        padding: 0vw;
+    }
+    .digital-innovation img{
+        width: 13.875vw;
+        height: 10.525vw;
+        margin: 0vw;
+    }
+    .innovate{
+        display: flex;
+        gap: 9.351vw;
+    }
+    .innovation-content{
+        margin-top: 0vw;
+    }
+    #future{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.4rem;
+        font-weight: 500;
+    }
+    #time{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.4rem;
+        font-weight: 500;
+    }
+    #make{
+        font-family: 'Manrope', sans-serif;
+        font-size: 1.1rem;
+        line-height: 28px;
+        margin-left: 0.244vw;
+    }
+    #digital{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.75rem;
+        color: #3F3C3D;
+        line-height: 160%;
+        margin: 1vw 0vw;
+    }
+    /* Trends AI and machine learning  */
+    .Trends-ai-ml{
+        background-color: #FFF5D9;
+        width: 100%;
+        height: 100%;
+        border-radius: 15px;
+        margin:0vw;
+        padding:2vw;
+        justify-self: center;
+        justify-content: space-between;
+    }
+    .ml-image{
+        display: flex;
+        gap: 15px;
+        padding: 0vw;
+    }
+    .ml-image img{
+        width: 13.875vw;
+        height: 10.525vw;
+        margin: 0vw;
+    }
+    .ml{
+        display: flex;
+        gap: 9.351vw;
+    }
+    .ml-content{
+        margin-top: 0vw;
+    }
+    #trends{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.4rem;
+        font-weight: 500;
+    }
+    #time{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.4rem;
+        font-weight: 500;
+    }
+    #david{
+        font-family: 'Manrope', sans-serif;
+        font-size: 1.1rem;
+        line-height: 27px;
+        margin-left: 3px;
+    }
+    #ai-ml{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.775rem;
+        color: #3F3C3D;
+        line-height: 160%;
+        margin: 1vw 0vw;
+    }
+    /* lunch time */
+    .lunch-time{
+        background-color: #FFF5D9;
+        width: 100%;
+        height: 100%;
+        border-radius: 15px;
+        margin:0vw;
+        padding:2vw;
+        justify-self: center;
+        justify-content: space-between;
+    }
+    #lunch{
+        color: #0F0B0C;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.7rem;
+        font-weight: 500;
+        padding: 0vw 0vw 0vw 0vw;
+        text-align: center;
+    }
+    #timing{
+        color: #0F0B0C;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.5rem;
+        font-weight: 500;
+        margin: 0vw 30vw;
+    }
+    /* Digital marketing */
+    .digital-marketing{
+        background-color: #FFF5D9;
+        width: 100%;
+        height: 100%;
+        border-radius: 15px;
+        margin:0vw;
+        padding:2vw;
+        justify-self: center;
+        justify-content: space-between;
+    }
+    .dg-image{
+        display: flex;
+        gap: 15px;
+        padding: 0vw;
+    }
+    .dg-image img{
+        width: 13.875vw;
+        height: 10.525vw;
+        margin: 0vw;
+    }
+    .dg{
+        display: flex;
+        gap: 9.351vw;
+    }
+    .dg-content{
+        margin-top: 0vw;
+    }
+    #marketing{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.4rem;
+        font-weight: 500;
+    }
+    #market-time{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.4rem;
+        font-weight: 500;
+    }
+    #jenifer{
+        font-family: 'Manrope', sans-serif;
+        font-size: 1.1rem;
+        line-height: 25px;
+    }
+    #dgmk{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.755rem;
+        color: #3F3C3D;
+        line-height: 160%;
+        margin: 1vw 0vw;
+    }
+    /* Introduction to blockchain */
+    .intro-to-blockchain{
+        background-color: #FFF5D9;
+        width: 100%;
+        height: 100%;
+        border-radius: 15px;
+        margin:0vw;
+        padding:2vw;
+        justify-self: center;
+        justify-content: space-between;
+    }
+    .bk-image{
+        display: flex;
+        gap: 15px;
+        padding: 0vw;
+    }
+    .bk-image img{
+        width: 13.875vw;
+        height: 10.525vw;
+        margin: 0vw;
+    }
+    .bk{
+        display: flex;
+        gap: 14.351vw;
+    }
+    .bk-content{
+        margin-top: 0vw;
+    }
+    #blockchain{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.4rem;
+        font-weight: 500;
+    }
+    #blockchain-time{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.4rem;
+        font-weight: 500;
+    }
+    #emily{
+        font-family: 'Manrope', sans-serif;
+        font-size: 1.1rem;
+        line-height: 25px;
+    }
+    #bkcn{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.779rem;
+        color: #3F3C3D;
+        line-height: 160%;
+        margin: 1vw 0vw;
+    }
+    /* See all schedule */
+    .see-all{
+        width: 100%;
+        height: 2.813vw;
+        margin: 0vw;
+        justify-self: center;
+        align-items: center;
+        text-align: center;
+    }
+    #see-all{
+        background-color: #7A38FC;
+        color: white;
+        height: 4.813vw;
+        width: 18vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 1rem;
+    }
+    #see-all:hover{
+        color: #7A38FC;
+        background-color: white;
+    }
+    /* Monk Events */
+    .Monk-Events{
+        background-color: #FFF5D9;
+        width: 100%;
+        height: 100%;
+        margin: 0vw 0vw 0vw 0vw;
+    }
+    .me-content{
+        display: flex;
+        gap: 0vw;
+        padding: 5vw 5vw 0vw 5vw;
+        justify-content: space-between;
+    }
+    #me{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 2.475rem;
+        font-weight: 550;
+        line-height: 110%;
+        letter-spacing: 2%;
+    }
+    #insta{
+        border-radius: 10px;
+        background-color: #FFF5D9;
+        width: 14.417vw;
+        height: 3.813vw;
+        color: black;
+        font-family: 'Manrope', sans-serif; 
+        font-weight: 600;
+        margin: 0vw 0vw 0vw 17.597vw;
+        border: 1px solid #0F0B0C;
+        cursor: pointer;
+    }
+    #insta:hover{
+        color: white;
+        background-color: black;
+    }
+    .me-image{
+        margin: 0vw;
+        width: 100%;
+        height: 100%;
+        justify-self: baseline;
+        text-align-last: justify;
+        padding: 5vw 5vw;
+    }
+    #reel1{
+        width: 19.063vw;
+        height: 34.417vw;
+        margin: 0vw;
+    }
+    #reel2{
+        width: 19.063vw;
+        height: 34.417vw;
+        margin: 0vw;
+    }
+    #reel3{
+        width: 19.063vw;
+        height: 34.417vw;
+        margin: 0vw;
+    }
+    #reel4{
+        width: 19.063vw;
+        height: 34.417vw;
+        margin: 0vw;
+    }
+    /* check our gallery */
+    .check-our-gallery{
+        width: 100%;
+        height: 100%;
+        padding: 5vw 0vw;
+    }
+    #check{
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        font-size: 3.5rem;
+        text-align: center;
+    }
+    #team{
+        font-family: 'Manrope', sans-serif;
+        font-size: 1.1rem;
+        margin: 0vw;
+        line-height: 160%;
+        color: #3F3C3D;
+        text-align: center;
+    }
+    .gallery-img{
+        width: 100%;
+        height: 51.771vw;
+        display: flex;
+        justify-content: space-between;
+        padding: 4vw 10vw;
+    }
+    #Frame1{
+        width: 18.63vw;
+        height: 66.771vw;
+        margin: 0vw;
+        padding: 0vw;
+    }
+    #Frame2{
+        width: 18.63vw;
+        height: 58.135vw;
+        margin: 0vw;
+    }
+    #Frame3{
+        width: 18.063vw;
+        height: 66.771vw;
+        margin: 0vw;
+        padding: 0vw;
+    }
+    #Frame4{
+        width: 18.063vw;
+        height: 61.854vw;
+        margin: 0vw;
+    }
+    #view-all-gallery{
+        background-color: #7A38FC;
+        color: white;
+        height: 4.813vw;
+        width: 18vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        margin: 25vw 0vw 0vw 0vw;
+        font-size: 1rem;
+        font-weight: 500;
+        line-height: 160%;
+    }
+    .viewallgallery{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    #view-all-gallery:hover{
+        color: #7A38FC;
+        background-color: white;
+    }
+    /* tech achievement */
+    .tech-achievement{
+        width: 100%;
+        height: 100%;
+        margin: 0vw 0vw 0vw 0vw;
+        padding: 5vw;
+    }
+    .ta{
+        width: 100%;
+        height: 100%;
+        position: relative;
+        background: url(../img/bg2.png) center / cover no-repeat;
+        border-radius: 10px;
+        /* margin-left: 115px; */
+        display: flex;
+        justify-self: center;
+        align-items: end;
+    }
+    .tech{
+        display: grid;
+        gap: 2vw;
+        padding: 2vw;
+    }
+    #join{
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        font-size: 2.1rem;
+        color: white;
+        margin-left: 50px;
+        margin: 0vw;
+        line-height: 110%;
+        letter-spacing: 2%;
+    }
+    #achieve{
+        color: white;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.9rem;
+        line-height: 160%;
+        margin: 0vw;
+        color: #DBDADB;
+    }
+    #buy-tickets{
+        background-color: #FEBF00;
+        color: black;
+        height: 3.9vw;
+        width: 10.883vw;
+        border: 1px solid #FEBF00;
+        border-radius: 8px;
+        font-size: 1rem;
+        font-weight: 500;
+        line-height: 160%;
+        margin: 0vw;
+    }
+    .ta img{
+        width: 20vw;
+        height: 31.479vw;
+        position: absolute;
+        margin: -10.5vw 0vw 0vw 65vw;
+        display: flex;
+        justify-content: end;
+        align-items: end;
+    }
+    /* footer */
+    .footer{
+        position: relative;
+        overflow: hidden;
+        background:url("../img/bg3.png") center/cover no-repeat;
+        height: 100%;
+    }
+    .footer-content{
+        text-align: center;
+    }
+    .bg-shape img{
+        margin-top: 50px;
+        width: 70%;
+    }
+    #news{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        font-size: 2.875rem;
+        line-height: 110%;
+        letter-spacing: 2%;
+        margin-top: -150px;
+    }
+    #info{
+        color: #DBDADB;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.9rem;
+        line-height: 160%;
+        margin-top: 10px;
+    }
+    .email-button{
+        margin-top: 40px;
+    }
+    #email{
+        width: 29.521vw;
+        height: 3.817vw;
+        border-radius: 8px;
+        border: 1px solid white;
+    }
+    #subscribe{
+        width: 8.463vw;
+        height: 3.813vw;
+        background-color: #7A38FC;
+        color: white;
+        border-radius: 8px;
+        border: 1px solid #7A38FC;
+        margin-left: 10px;
+        cursor: pointer;
+    }
+    #subscribe:hover{
+        color: #7A38FC;
+        background-color: white;
+    }
+    .eventive{
+        display: flex;
+        margin: 2vw 5vw 1vw 5vw;
+        justify-content: space-between;
+        padding: 0vw 0vw;
+    }
+    #event{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        line-height: 110%;
+        letter-spacing: -1%;
+        font-size: 1.5rem;
+        margin-top: 9px;
+    }
+    .events{
+        display: flex;
+        margin-top: 10px;
+        gap: 1.927vw;
+    }
+    .events a{
+        color: white;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.825rem;
+        line-height: 160%;
+        text-decoration: underline;
+        text-underline-offset: 0.3vw;
+    }
+    .events a:hover{
+        color: #7A38FC;
+    }
+    .icons{
+        display: flex;
+        gap: 0.576vw;
+    }
+    .icons img{
+        width: 2.1rem;
+        height: 2.1rem;
+        border-radius: 30px;
+        cursor: pointer;
+    }
+    .icons img:hover{
+        background-color: #7A38FC;
+    }
+    #line img{
+        width: 89.938vw;
+        height: 0.15vw;
+        margin: 0vw 5vw;
+    }
+    .copyright{
+        display: flex;
+        /* margin: 1vw 5vw; */
+        gap: 0vw;
+        justify-content: space-between;
+        padding: 2vw 5vw;
+    }
+    #copy{
+        color: #DBDADB;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.825rem;
+        line-height: 160%;
+    }
+    .links{
+        display: flex;
+        gap: 3.122vw;
+    }
+    a{
+        color: white;
+        text-decoration: underline;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.925rem;
+        line-height: 160%;
+    }
+}
+
+
+
+/* responsive tablet view*/
+/* section 1 */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    .header {
+        position: relative;
+        overflow: hidden;
+        background:url("../img/bg.png") center/cover no-repeat;
+    }
+    .navbar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 5.99vw;
+        display: flex;
+        gap: 0vw;
+        align-items: baseline;
+        padding: 4vw 4vw;
+        justify-content: space-between;
+    }
+    .nav-logo {
+        display: flex;
+        height: 100%;
+        gap: 0px;
+        font-size: 0.625rem;
+        align-items: center;
+        padding: 0vw;
+    }
+    #Monks{
+        width: 18.229vw;
+        height: 2.083vw;
+    }
+    .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 3.255vw;
+        height: 100%;
+    }
+    .nav-links a {
+        display: flex;
+        align-items: center;
+        height: 100%;
+        color: white;
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+        font-size: 0.85rem;
+        font-weight: 500;
+        font-family: 'Manrope', sans-serif;
+    }
+    .getstarted{
+        align-items: baseline;
+    }
+    .btn{
+        background-color: #0f0b0c;
+        color: white;
+        height: 4.75vw;
+        width: 13vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        margin: -2.5vw 0vw 0vw 0vw;
+        font-family: 'Manrope', sans-serif;
+        font-weight: 600;
+        font-size: 0.755rem;
+        cursor: pointer;
+    }
+    .btn:hover{
+        background-color: #7A38FC;
+    }
+    .parts{
+        display: flex;
+        width: 100%;
+        /* margin: 10vw 0vw 0vw 4vw; */
+        height: 100%;
+        padding: 9vw 4vw 0vw 4vw;
+    }
+    .left-card{
+        justify-content: center;
+        align-items: center;
+        margin: 4vw 0vw;
+        width: auto;
+        height: 100%;
+        display: flow-root;
+    }
+    .titleh2{
+        color: white;
+        display: block;
+        font-size: 0.975rem;
+        width: 30.719vw;
+        height: 0%;
+        font-weight: bold;
+        font-family: 'Manrope', sans-serif;
+    }
+    .titleh1{
+        color: white;
+        font-size: 2.6rem;
+        width: 42.719vw;
+        height: 0%;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        margin: 0vw;
+    }
+    .para1{
+        color: white;
+        width: 55.563vw;
+        height: 0%;
+        font-size: 0.8rem;
+        font-family: 'Manrope', sans-serif;
+        margin: 0vw;
+        line-height: 150%;
+        font-weight: 500;
+    }
+    .btn1{
+        margin: 3vw 0vw 0vw 0vw;
+        width: 30.396vw;
+        height: 0%;
+    }
+    #b1{
+        background-color: #7A38FC;
+        color: white;
+        height: 5.813vw;
+        width: 13vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        font-size: 0.9rem;
+    }
+    #b2{
+        background-color: #0f0b0c;
+        color: white;
+        height: 5.813vw;
+        width: 13.353vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        margin-left: 25px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        font-size: 0.9rem;
+    }
+    #b2:hover{
+        background-color: #7A38FC;
+    }
+    .right-card img{
+        width: 39.125vw;
+        height: 43.688vw;
+        /* padding: 9.115vw; */
+        margin: 0vw;
+    }
+    .vector01{
+        margin: 0vw;
+    }
+    .vector01 img{
+        height: 0px;
+        margin: 0vw;
+        display: none;
+    }
+    /* Section2 */
+    .logos{
+        background-color: #FFF5D9;
+        display: flex;
+        width: 100%;
+        height: 8.875vw;
+        padding: 2vw;
+        gap: 0px;
+        justify-content: space-between;
+    }
+    .logo1{
+        width: 10vw;
+        height: 1.25vw;
+        padding-top: 10px;
+        padding-left: 10px;
+    }
+    #logo1{
+        width: 100px;
+        height: 20px;
+        margin-top: -20px;
+    }
+    .logo2{
+        width: 9.74vw;
+        height: 2.083vw;
+    }
+    #logo2{
+        width: 110px;
+        height: 20px;
+    }
+    .logo3{
+        width: 9.74vw;
+        height: 2.083vw;
+    }
+    #logo3{
+        width: 120px;
+        height: 22px;
+        margin-left: 5px;
+    }
+    .logo4{
+        width: 8.229vw;
+        height: 2.083vw;
+    }
+    #logo4{
+        width: 120px;
+        height: 22px;
+        margin-left: 5px;
+    }
+    .logo5{
+        width: 8.073vw;
+        height: 2.083vw;
+    }
+    #logo5{
+        width: 120px;
+        height: 25px;
+        margin-left: 12px;
+    }
+    .logo6{
+        width: 9.479vw;
+        height: 2.083vw;
+    }
+    #logo6{
+        width: 100px;
+        height: 20px;
+        margin-left: 32px;
+    }
+    #logo_second{
+        width: 13vw;
+    }
+    /* section3 */
+    .About-the-event{
+        width: 100%;
+        height: 100%;
+        margin: 7vw 0vw 0vw 0vw;
+    }
+    .content{
+        display: flex;
+        height: auto;
+        margin: 0vw 0vw 0vw 0vw;
+        justify-content: space-between;
+        gap: 0vw;
+        padding: 0vw 6vw;
+        align-items: center;
+    }
+    .content h1{
+        width: 32.74vw;
+        height: auto;
+        font-size: 1.6rem;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        margin: 0vw 0vw 0vw 0vw;
+    }
+    .content p{
+        width: 70vw;
+        height: auto;
+        font-size: 0.7rem;
+        font-family: 'Manrope', sans-serif;
+        margin: 0vw 0vw 0vw 2vw;
+    }
+    .content p span {
+        color: #7A38FC;
+    }
+    .photos{
+        /*main-top: 50px; */
+        width: 100%;
+        height: 100%;
+        /* margin-left: 70px; */
+        margin: 0vw 0vw;
+        justify-content: space-between;
+        padding: 7vw 6vw;
+        align-items: center;
+    }
+    .photo1 img{
+        width: 38.688vw;
+        height: 25.854vw;
+    }
+    .photo2 img{
+        width: 19.167vw;
+        height: 25.854vw;
+        margin: 0px;
+    }
+    .photo3 img{
+        width: 19.063vw;
+        height: 25.854vw;
+        margin-left: px;
+    }
+    .i1 img{
+        width: 8.357vw;
+        height: 7.628vw;
+    }
+    .i2{
+        margin-left: 95%;
+        margin-top: -180px;
+    }
+    .i2 img{
+        width: 4.982vw;
+        height: 7.339vw;
+        margin-top: 80px;
+    }
+    /* section4 */
+    .event-boasts{
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+        background:url("../img/bg.png") center/cover no-repeat;
+        height: 70vw;
+    }
+    .content1{
+        display: flex;
+        width: 100%;
+        height: 32.031vw;
+    }
+    .pic{
+        width: 20.25vw;
+        height: 38.031vw;
+    }
+    .img1 img{
+        width: 25.25vw;
+        height: 55.031vw;
+        margin-left: 40px;
+    }
+    .imageee{
+        margin-top: -70px;
+    }
+    .imageee img{
+        margin-left: 90px;
+        margin-top: -0px;
+    }
+    .event-details{
+        width: 23.438vw;
+        height: 20.521vw;
+        margin-left: 110px;
+        margin-top: 120px;
+    }
+    .details1{
+        width: 30.719vw;
+        height: 15.073vw;
+    }
+    .details1 h2{
+        color: white;
+        width: 45.042vw;
+        height: 7.969vw;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        font-size: 2.2rem;
+    }
+    .details1 p{
+        color: #bbb8b8;
+        width: 60.719vw;
+        height: 4.063vw;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.925rem;
+        line-height: 20px;
+        margin: 10vw 0vw 0vw 0vw;
+    }
+    .details2{
+        display: flow;
+        width: 30.719vw;
+        height: 15.073vw;
+        margin: 13.021vw 0vw 0vw 0vw;
+    }
+    .p1 h6{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.5rem;
+        font-weight: 400;
+        margin-bottom: 15px;
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+        text-decoration-color: #bbb8b8;
+    }
+    .p1 p b{
+        color: white;
+        font-family: 'Manrope', sans-serif;
+        font-weight: 600;
+        font-size: 0.955rem;
+    }
+    .p1 p{
+        color: grey;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.925rem;
+    }
+    .p2{
+        margin: 3vw 0vw;
+    }
+    .p2 h6{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.3rem;
+        font-weight: 400;
+        margin-bottom: 15px;
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+        text-decoration-color: #bbb8b8;
+        width: 25vw;
+    }
+    .p2 p b{
+        color: white;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.955rem;
+        font-weight: 600;
+    }
+    .p2 p{
+        color: grey;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.925rem;
+    }
+    .img2 img{
+        width: 24.25vw;
+        height: 48.031vw;
+        margin: 27.5vw 12vw;
+    }
+    /* section5 */
+    .meet-the-speakers{
+        background-color: #FFF5D9;
+        width: 100%;
+        height: 50.906vw;
+    }
+    .speakers{
+        display: flex;
+        width: auto;
+        height: auto;
+        padding: 7vw 15vw 0vw 5vw;
+        /* gap: 15vw; */
+        /* margin: 0vw 5vw; */
+        justify-content: space-between;
+    }
+    .incredible{
+        display: flex;
+        width: 50.375vw;
+        height: 5.313vw;
+        margin: 0vw;
+    }
+    .incredible h2{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.9rem;
+        font-weight: 600;
+    }
+    .incredible img{
+        width: 3.607vw;
+        height: 3.817vw;
+        margin: 3vw -1vw;
+    }
+    .view_all_speakers{
+        width: 9.427vw;
+        height: 2.813vw;
+    }
+    .incredible span{
+        text-decoration: underline;
+        text-decoration-color: #FEBF00;
+        text-underline-offset: 0.6vw;
+    }
+    #view{
+        background-color: #7A38FC;
+        color: white;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        height: 5.913vw;
+        width: 18vw;
+        margin: 0vw;
+        cursor: pointer;
+    }
+    #view:hover{
+        color: #7A38FC;
+        background-color: white;
+    }
+    .speakers-images{
+        display: flex;
+        margin: 10vw 0vw 0vw 0vw;
+        width: 100%;
+        height: 22.927vw;
+        padding: 0vw 5vw;
+        gap: 0vw;
+        justify-content: space-between;
+    }
+    /* section6 */
+    .browse-all-schedules{
+        width: 100%;
+        height: 100%;
+    }
+    .schedules-titles{
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: auto;
+        /* margin: 3vw 0vw 0vw 0vw;*/
+    }
+    .schedules-titles h2{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 2.5rem;
+        font-weight: 600;
+        width: 100%;
+        height: auto;
+        justify-content: center;
+        text-align: center;
+    }
+    .schedules-titles p{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.95rem;
+        width: 100%;
+        height: auto;
+        /* margin-left: 0px; */
+        /* margin-top: 27px; */
+        color: #3F3C3D;
+        justify-content: center;
+        text-align: center;
+        margin:0vw;
+    }
+    .schedules-titles img{
+        width: 78.938vw;
+        /* height: 4.857vw; */
+        margin-left: -100px;
+        margin-top: -55px;
+        display: none;
+    }
+    .schedule-content{
+        width: 100%;
+        height: 100%;
+        padding: 4vw 0vw;
+    }
+    .calendar{
+        display: flex;
+        width: 80.938vw;
+        height: 6vw;
+        background-color: #0F0B0C;
+        border-radius: 15px;
+        margin: 0vw;
+        justify-self: center;
+        padding: 2vw 2vw;
+        justify-content: space-between;
+    }
+    .calendar img{
+        width: 2vw;
+        height: 2vw;
+        margin: 0vw;
+    }
+    #day1{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 400;
+        margin: 0vw;
+        width: 40px;
+    }
+    #sun{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 400;
+        margin-left: 15px;
+    }
+    #innovation{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 400;
+        margin-left: 60px;
+    }
+    /* innovation */
+    .innovation{
+        background-color: #FFF5D9;
+        width: 80.938vw;
+        height: 12.698vw;
+        border-radius: 15px;
+        margin: 3vw 0vw 3vw 0vw;
+        justify-self: center;
+        padding: 1vw 1vw 1vw 0vw;
+    }
+    .digital-innovation{
+        display: flex;
+        gap: 2vw;
+        justify-content: space-between;
+        padding: 0vw 2vw;
+        width: 100%;
+    }
+    .digital-innovation img{
+        width: 13.875vw;
+        height: auto;
+        margin: 0vw;
+    }
+    .innovate{
+        display: flex;
+        gap: 0vw;
+        justify-content: space-between;
+    }
+    .innovation-content{
+        margin: 0vw;
+    }
+    #future{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 500;
+    }
+    #time{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 500;
+    }
+    #make{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.795rem;
+        line-height: 25px;
+        margin-left: 3px;
+    }
+    #digital{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.498rem;
+        margin-top: 5px;
+        color: #3F3C3D;
+        line-height: 160%;
+    }
+    /* Trends AI and machine learning  */
+    .Trends-ai-ml{
+        background-color: #FFF5D9;
+        width: 80.938vw;
+        height: 12.698vw;
+        border-radius: 15px;
+        margin: 3vw 0vw 3vw 0vw;
+        justify-self: center;
+        padding: 1vw 1vw 1vw 0vw;
+    }
+    .ml-image{
+        display: flex;
+        gap: 2vw;
+        justify-content: space-between;
+        padding: 0vw 2vw;
+        width: 100%;
+    }
+    .ml-image img{
+        width: 13.875vw;
+        height: auto;
+        margin: 0vw;
+    }
+    .ml{
+        display: flex;
+        gap: 0vw;
+        justify-content: space-between;
+    }
+    .ml-content{
+        margin: 0vw;
+    }
+    #trends{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 500;
+    }
+    #time{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 500;
+    }
+    #david{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.875rem;
+        line-height: 25px;
+        margin-left: 3px;
+    }
+    #ai-ml{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.518rem;
+        margin-top: 10px;
+        color: #3F3C3D;
+        line-height: 160%;
+    }
+    /* lunch time */
+    .lunch-time{
+        background-color: #FFF5D9;
+        width: 80.938vw;
+        height: 12.698vw;
+        border-radius: 15px;
+        margin: 3vw 0vw 3vw 0vw;
+        justify-self: center;
+        padding: 3vw;
+    }
+    #lunch{
+        color: #0F0B0C;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.2rem;
+        font-weight: 500;
+        /* margin-left: 180px; */
+        padding: 0vw;
+        text-align: center;
+    }
+    #timing{
+        color: #0F0B0C;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.2rem;
+        font-weight: 500;
+        margin: 0vw;
+        text-align: center;
+    }
+    /* Digital marketing */
+    .digital-marketing{
+        background-color: #FFF5D9;
+        width: 80.938vw;
+        height: 12.698vw;
+        border-radius: 15px;
+        margin: 3vw 0vw 3vw 0vw;
+        justify-self: center;
+        padding: 1vw 1vw 1vw 0vw;
+    }
+    .dg-image{
+        display: flex;
+        gap: 2vw;
+        justify-content: space-between;
+        padding: 0vw 2vw;
+        width: 100%;
+    }
+    .dg-image img{
+        width: 13.875vw;
+        height: auto;
+        margin: 0vw;
+    }
+    .dg{
+        display: flex;
+        gap: 0vw;
+        justify-content: space-between;
+    }
+    .dg-content{
+        margin: 0vw;
+    }
+    #marketing{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 500;
+    }
+    #market-time{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 500;
+    }
+    #jenifer{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.825rem;
+        line-height: 3.255vw;
+    }
+    #dgmk{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.5rem;
+        margin-top: 10px;
+        color: #3F3C3D;
+        line-height: 160%;
+    }
+    /* Introduction to blockchain */
+    .intro-to-blockchain{
+        background-color: #FFF5D9;
+        width: 80.938vw;
+        height: 12.698vw;
+        border-radius: 15px;
+        margin: 3vw 0vw 3vw 0vw;
+        justify-items: center;
+        padding: 1vw 1vw 1vw 0vw;
+    }
+    .bk-image{
+        display: flex;
+        gap: 2vw;
+        justify-content: space-between;
+        padding: 0vw 2vw;
+        width: 100%;
+    }
+    .bk-image img{
+        width: 13.875vw;
+        height: auto;
+        margin: 0vw;
+    }
+    .bk{
+        display: flex;
+        gap: 0vw;
+        justify-content: space-between;
+    }
+    .bk-content{
+        margin: 0vw;
+    }
+    #blockchain{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 500;
+    }
+    #blockchain-time{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 500;
+    }
+    #emily{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.825rem;
+        line-height: 25px;
+    }
+    #bkcn{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.515rem;
+        margin-top: 5px;
+        color: #3F3C3D;
+        line-height: 160%;
+    }
+    /* See all schedule */
+    .see-all{
+        width: 100%;
+        height: 2.813vw;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        justify-self: center;
+    }
+    #see-all{
+        background-color: #7A38FC;
+        color: white;
+        height: 6.213vw;
+        width: 22vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    #see-all:hover{
+        color: #7A38FC;
+        background-color: white;
+    }
+    /* Monk Events */
+    .Monk-Events{
+        background-color: #FFF5D9;
+        width: 100%;
+        height: 55.979vw;
+        margin: 0vw;
+    }
+    .me-content{
+        display: flex;
+        /* padding-top: 40px; */
+        /* padding-left: 70px; */
+        gap: 0vw; 
+        justify-content: space-between;
+        padding: 4vw 5vw;
+    }
+    #me{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.675rem;
+        font-weight: 550;
+        line-height: 110%;
+        letter-spacing: 2%;
+    }
+    #insta{
+        border-radius: 10px;
+        background-color: #FFF5D9;
+        width: 19vw;
+        height: 5.813vw;
+        color: black;
+        font-family: 'Manrope', sans-serif;
+        font-weight: 600;
+        margin-left: 0px;
+        border: 1px solid #0F0B0C;
+        font-size: 13px;
+        cursor: pointer;
+    }
+    #insta:hover{
+        color: white;
+        background-color: black;
+    }
+    .me-image{
+        margin: 0vw;
+        width: 100%;
+        height: 25.417vw;
+        text-align-last: justify;
+        padding: 0vw 5vw;
+    }
+    #reel1{
+        width: 19.063vw;
+        height: 34.417vw;
+        margin: 0vw;
+    }
+    #reel2{
+        width: 19.063vw;
+        height: 34.417vw;
+        margin: 0vw;
+    }
+    #reel3{
+        width: 19.063vw;
+        height: 34.417vw;
+        margin: 0vw;
+    }
+    #reel4{
+        width: 19.063vw;
+        height: 34.417vw;
+        margin: 0vw;
+    }
+    /* check our gallery */
+    .check-our-gallery{
+        width: 100%;
+        height: 100%;
+        padding: 5vw 0vw;
+    }
+    #check{
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        font-size: 2.1rem;
+        text-align: center;
+        margin: 0vw;
+    }
+    #team{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.74rem;
+        margin-top: 10px;
+        line-height: 160%;
+        color: #3F3C3D;
+        text-align: center;
+    }
+    .gallery-img{
+        width: 100%;
+        height: 51.771vw;
+    }
+    #Frame1{
+        width: 18.63vw;
+        height: 65.771vw;
+        margin-left: 0px;
+        padding-top: 0px;
+    }
+    #Frame2{
+        width: 18.63vw;
+        height: 58.135vw;
+        margin-left: 0px;
+        margin-bottom: 0px;
+    }
+    #Frame3{
+        width: 18.063vw;
+        height: 65.771vw;
+        margin-left: 0px;
+        padding-top: 0px;
+    }
+    #Frame4{
+        width: 18.063vw;
+        height: 60.854vw;
+        margin-left: 0px;
+        margin-bottom: 0px;
+    }
+    #view-all-gallery{
+        background-color: #7A38FC;
+        color: white;
+        height: 6.813vw;
+        width: 23vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        margin: 27vw 0vw 0vw 0vw;
+        font-size: 1rem;
+        font-weight: 500;
+        line-height: 160%;
+        cursor: pointer;
+    }
+    .viewallgallery{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    #view-all-gallery:hover{
+        color: #7A38FC;
+        background-color: white;
+    }
+    /* tech achievement */
+    .tech-achievement{
+        width: 100%;
+        height: 24.479vw;
+        margin: 0vw;
+    }
+    .ta{
+        width: 89vw;
+        height: 27.146vw;
+        position: relative;
+        background: url(../img/bg2.png) center / cover no-repeat;
+        border-radius: 10px;
+        margin: 0vw;
+        display: flex;
+        justify-self: center;
+    }
+    .tech{
+        display: grid;
+        gap: 0vw;
+        padding: 3vw;
+    }
+    #join{
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        font-size: 1.8rem;
+        color: white;
+        margin: 0px;
+        line-height: 110%;
+        letter-spacing: 2%;
+    }
+    #achieve{
+        color: white;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.73rem;
+        line-height: 160%;
+        margin: 0px;
+        color: #DBDADB;
+    }
+    #buy-tickets{
+        background-color: #FEBF00;
+        color: black;
+        height: 3.9vw;
+        width: 10.883vw;
+        border: 1px solid #FEBF00;
+        border-radius: 8px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        line-height: 160%;
+        margin: 0px;
+    }
+    .ta img{
+        width: 22.521vw;
+        height: 38.479vw;
+        position: absolute;
+        margin-top: -9.8vw;
+        margin-left: 67.708vw;
+    }
+    /* footer */
+    .footer{
+        position: relative;
+        overflow: hidden;
+        background:url("../img/bg3.png") center/cover no-repeat;
+        height: 100%;
+        margin-top: 5vw;
+        padding: 0vw;
+    }
+    .footer-content{
+        text-align: center;
+    }
+    .bg-shape img{
+        margin-top: 50px;
+        width: 90%;
+    }
+    #news{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        font-size: 1.875rem;
+        line-height: 110%;
+        letter-spacing: 2%;
+        margin-top: -150px;
+    }
+    #info{
+        color: #DBDADB;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.75rem;
+        line-height: 160%;
+        margin-top: 10px;
+    }
+    .email-button{
+        margin-top: 40px;
+    }
+    #email{
+        width: 35.521vw;
+        height: 5.817vw;
+        border-radius: 8px;
+        border: 1px solid white;
+    }
+    #subscribe{
+        width: 11.463vw;
+        height: 5.813vw;
+        background-color: #7A38FC;
+        color: white;
+        border-radius: 8px;
+        border: 1px solid #7A38FC;
+        margin-left: 10px;
+        cursor: pointer;
+    }
+    #subscribe:hover{
+        color: #7A38FC;
+        background-color: white;
+    }
+    .eventive{
+        display: flex;
+        gap: 115px;
+        padding: 0vw;
+        margin: 2vw 5vw 1vw 5vw;
+        justify-content: space-between;
+    }
+    #event{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        line-height: 110%;
+        letter-spacing: -1%;
+        font-size: 1.3rem;
+        margin-top: 45px;
+    }
+    .events{
+        display: grid;
+        margin-top: 10px;
+        gap: 15px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .events a{
+        color: white;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.825rem;
+        line-height: 160%;
+        text-decoration: underline;
+        text-underline-offset: 0.3vw;
+    }
+    .events a:hover{
+        color: #7A38FC;
+    }
+    .icons{
+        display: flex;
+        gap: 5px;
+        margin-left: 0px;
+        margin-top: 40px;
+    }
+    .icons img{
+        width: 2.1rem;
+        height: 2.1rem;
+        border-radius: 30px;
+        cursor: pointer;
+    }
+    .icons img:hover{
+        background-color: #7A38FC;
+    }
+    #line img{
+        width: 90vw;
+        height: 0.25vw;
+        margin: 0vw 5vw;
+    }
+    .copyright{
+        display: flex;
+        margin-left: 0px;
+        margin-top: 0px;
+        gap: 0px;
+        justify-content: space-between;
+        margin: 1vw 5vw;
+        padding: 0vw;
+    }
+    #copy{
+        color: #DBDADB;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.825rem;
+        line-height: 160%;
+    }
+    .links{
+        display: flex;
+        gap: 25px;
+    }
+    a{
+        color: white;
+        text-decoration: underline;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.825rem;
+        line-height: 160%;
+    }
+}
+
+/* Mobile Devices */
+@media only screen and (min-width: 320px) and (max-width: 767px){
+    /* section1 */
+    .header{
+        position: relative;
+        overflow: hidden;
+        background: url(../img/bg.png) center / cover no-repeat;
+        width: 100vw;
+    }
+    .navbar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 5.99vw;
+        display: flex;
+        gap: 0vw;
+        align-items: center;
+        padding: 8vw 2vw 0vw 4vw;
+        justify-content: space-between;
+    }
+    .nav-logo {
+        display: flex;
+        align-items: center;
+        gap: 0vw;
+        height: 100%;
+        font-size: 1.125rem;
+        padding: 0vw 0vw 0vw 0vw;
+    }
+    #Monks{
+        width: 23.824vw;
+        height: 3.353vw;
+    }
+    .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 1.647vw;
+        height: 100%;
+    }
+    .nav-links a {
+        display: flex;
+        align-items: center;
+        height: 100%;
+        color: white;
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+        font-size: 0.5rem;
+        font-weight: 500;
+        font-family: 'Manrope', sans-serif;
+    }
+    .btn{
+        background-color: #0f0b0c;
+        color: white;
+        height: 5.656vw;
+        width: 13.427vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        margin: 0px;
+        font-family: 'Manrope', sans-serif;
+        font-weight: 600;
+        font-size: 0.4rem;
+        cursor: pointer;
+    }
+    .btn:hover{
+        background-color: #7A38FC;
+    }
+    .parts{
+        display: flow-root;
+        width: 100%;
+        margin: 12vw 0vw 0vw 4vw;
+        height: 100%;
+        padding: 0vw;
+    }
+    .left-card{
+        justify-content: center;
+        align-items: center;
+        margin: 5.706vw 0vw;
+        width: 95.719vw;
+        height: 0%;
+        display: flow-root;
+    }
+    .titleh2{
+        color: white;
+        display: block;
+        font-size: 0.945rem;
+        width: 80.719vw;
+        height: 0%;
+        font-weight: bold;
+        font-family: 'Manrope', sans-serif;
+    }
+    .titleh1{
+        color: white;
+        font-size: 2.3rem;
+        width: 90.719vw;
+        height: 0%;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        margin: 0vw;
+        line-height: 110%;
+    }
+    .para1{
+        color: white;
+        width: 90.563vw;
+        height: 0%;
+        font-size: 0.7rem;
+        font-family: 'Manrope', sans-serif;
+        margin: 0vw;
+        line-height: 160%;
+        font-weight: 500;
+    }
+    .btn1{
+        margin: 0vw 0vw;
+        width: 70.396vw;
+        height: 2.813vw;
+    }
+    #b1{
+        background-color: #7938fc;
+        color: white;
+        height: 9.813vw;
+        width: 25vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        font-size: 0.755rem;
+    }
+    #b2{
+        background-color: #0F0B0C;
+        color: white;
+        height: 9.813vw;
+        width: 28vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        margin: 1.882vw 1.882vw;
+        cursor: pointer;
+        font-size: 0.8rem;
+    }
+    #b2:hover{
+        background-color: #7A38FC;
+    }
+    .right-card img{
+        width: 80vw;
+        margin: 7vw 0vw 0vw 0vw;
+        height: 100%;
+        padding: 1vw;
+    }
+    .vector01{
+        margin-bottom: 0vw;
+        display: none;
+    }
+    .vector01 img{
+        margin-left: 0vw;
+        width: 0vw;
+        display: none;
+    }
+    /* Section2 */
+    .logos{
+        background-color: #FFF5D9;
+        display: flex;
+        width: 100%;
+        height: 8.875vw;
+        padding: 2.041vw;
+        gap: 0vw;
+        justify-content: space-between;
+    }
+    .logo1{
+        width: 10vw;
+        height: 1.25vw;
+        padding: 0vw 0vw;
+    }
+    #logo1{
+        width: 13.265vw;
+        height: 3.316vw;
+    }
+    .logo2{
+        width: 9.74vw;
+        height: 2.083vw;
+    }
+    #logo2{
+        width: 12.755vw;
+        height: 4.592vw;
+        margin: 0vw;
+    }
+    .logo3{
+        width: 9.74vw;
+        height: 2.083vw;
+    }
+    #logo3{
+        width: 13.265vw;
+        height: 5.102vw;
+        margin: 0vw;
+    }
+    .logo4{
+        width: 8.229vw;
+        height: 2.083vw;
+    }
+    #logo4{
+        width: 13.265vw;
+        height: 5.102vw;
+        margin-left: -1.276vw;
+    }
+    .logo5{
+        width: 8.073vw;
+        height: 2.083vw;
+    }
+    #logo5{
+        width: 13.265vw;
+        height: 5.102vw;
+        margin-left: -1.276vw;
+    }
+    .logo6{
+        width: 9.479vw;
+        height: 2.083vw;
+    }
+    #logo6{
+        width: 11.48vw;
+        height: 4.592vw;
+        margin-left: -1.276vw;
+    }
+    #logo_second{
+        width: 13vw;
+    }
+    /* section3 */
+    .About-the-event{
+        width: 100%;
+        height: 100%;
+        margin: 0vw 0vw;
+        padding: 7vw 7vw;
+    }
+    .content{
+        display: grid;
+        height: auto;
+        margin: 0vw;
+        gap: 2vw;
+    }
+    .content h1{
+        width: 90.74vw;
+        height: auto;
+        font-size: 2rem;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        /* margin: 5vw 0vw 0vw 0vw; */
+        padding: 0vw;
+    }
+    .content p{
+        width: 90vw;
+        height: auto;
+        font-size: 1rem;
+        font-family: 'Manrope', sans-serif;
+        padding:0vw;
+    }
+    .content p span {
+        color: #7A38FC;
+    }
+    .photos {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 3.827vw;
+        width: 100%;
+        height: auto;
+        margin: 0vw;
+        padding: 2vw 0vw;
+    }
+    .photo1 {
+        grid-column: 1 / -1;
+    }
+    .photos img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        border-radius: 12px;
+    }
+    .photo1 img {
+        aspect-ratio: 2 / 1;
+    }
+    .photo2 img,
+    .photo3 img {
+        margin: 0vw;
+    }
+    .i1 img{
+        width: 5.357vw;
+        height: 4.628vw;
+        margin-top: 10px;
+        display: none;
+    }
+    .i2{
+        margin-left: 0%;
+        margin-top: 0vw;
+    }
+    .i2 img{
+        width: 3.982vw;
+        height: 5.339vw;
+        margin-top: 0vw;
+        display: none;
+    }
+    /* section4 */
+    .event-boasts{
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+        background:url("../img/bg.png") center/cover no-repeat;
+        height: 100%;
+        padding: 0vw 4vw;
+    }
+    .content1{
+        display: flow-root;
+        width: 100%;
+        height: 100%;
+    }
+    .pic{
+        width: 20.25vw;
+        height: 38.031vw;
+    }
+    .img1 img{
+        width: 27.25vw;
+        height: 50.031vw;
+        margin: 0vw;
+    }
+    .imageee{
+        margin-top: 0vw;
+        display: none;
+    }
+    .imageee img{
+        margin: 7.653vw 0vw;
+        width: 12.755vw;
+    }
+    .event-details{
+        width: auto;
+        height: auto;
+        margin: 2vw 0vw 0vw 0vw;
+        display: grid;
+        gap: 2vw;
+    }
+    .details1{
+        width: 60.719vw;
+        height: auto;
+        display: grid;
+        gap: 4vw;
+    }
+    .details1 h2{
+        color: white;
+        width: 95.042vw;
+        height: auto;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        font-size: 3rem;
+        line-height: 90%;
+    }
+    .details1 p{
+        color: #bbb8b8;
+        width: 95.719vw;
+        height: auto;
+        font-family: 'Manrope', sans-serif;
+        font-size: 1rem;
+        line-height: 7vw;
+        margin: 0vw;
+    }
+    .details2{
+        display: flex;
+        width: 100%;
+        height: auto;
+        margin-top: 0vw;
+        margin: 0vw;
+    }
+    .p1 h6{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 0.895rem;
+        font-weight: 400;
+        margin: 2.041vw 0vw;
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+        text-decoration-color: #bbb8b8;
+        width: 29vw;
+    }
+    .p1 p b{
+        color: white;
+        font-family: 'Manrope', sans-serif;
+        font-weight: 600;
+        font-size: 0.7rem;
+    }
+    .p1 p{
+        color: grey;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.695rem;
+    }
+    .p2{
+        margin:0vw 10.306vw;
+    }
+    .p2 h6{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 0.835rem;
+        font-weight: 400;
+        margin: 2.041vw 0vw;
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+        text-decoration-color: #bbb8b8;
+        width: 35vw;
+    }
+    .p2 p b{
+        color: white;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.7rem;
+        font-weight: 600;
+    }
+    .p2 p{
+        color: grey;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.695rem;
+    }
+    .img2 img{
+        width: 25.25vw;
+        height: 55.031vw;
+        margin: 0vw 0vw 0vw 60vw;
+    }
+    /* section5 */
+    .meet-the-speakers{
+        background-color: #FFF5D9;
+        width: 100%;
+        height: 100%;
+        padding: 5vw 4vw;
+    }
+    .speakers{
+        display: flex;
+        width: auto;
+        height: auto;
+        padding: 0vw 4vw 5vw 0vw;
+        gap: 0vw;
+        margin: 0vw;
+    }
+    .incredible{
+        display: flex;
+        width: 70.375vw;
+        height: 15.313vw;
+        margin: 0vw;
+    }
+    .incredible h2{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.3rem;
+        font-weight: 600;
+    }
+    .incredible img{
+        width: 4.607vw;
+        height: 4.817vw;
+        margin: 4.082vw -2vw;
+    }
+    .view_all_speakers{
+        width: 25.427vw;
+        height: 12.813vw;
+    }
+    .incredible span{
+        text-decoration: underline;
+        text-decoration-color: #FEBF00;
+        text-underline-offset: 0.6vw;
+    }
+    #view{
+        background-color: #7A38FC;
+        color: white;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        height: 10.913vw;
+        width: 27vw;
+        margin: 0vw;
+        cursor: pointer;
+        font-size: 0.8rem;
+    }
+    #view:hover{
+        color: #7A38FC;
+        background-color: white;
+    }
+    .speakers-images{
+        display: flow-root;
+        margin-top: 0vw;
+        width: 100%;
+        height: 100%;
+        padding: 5vw 0vw 0vw 0vw;
+    }
+    #Speaker1{
+        width: 43vw;
+    }
+    #Speaker2{
+        width: 43vw;
+        margin-left: 14px;
+    }
+    #Speaker3{
+        width: 43vw;
+        margin-top: 14px;
+    }
+    #Speaker4{
+        width: 43vw;
+        margin-left: 14px;
+    }
+    /* section6 */
+    .browse-all-schedules{
+        width: 90%;
+        height: 100%;
+        margin: 5vw;
+        padding: 0vw;
+    }
+    .schedules-titles{
+        align-items: center;
+        text-align: center;
+        width: 90.802vw;
+        height: auto;
+        margin-left: 0px;
+    }
+    .schedules-titles h2{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.7rem;
+        font-weight: 600;
+        width: 100%;
+        height: auto;
+        margin: 0vw 0vw;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .schedules-titles p{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.6rem;
+        width: 100%;
+        height: auto;
+        margin: 0vw;
+        color: #3F3C3D;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .schedules-titles img{
+        width: 75.938vw;
+        /* height: 4.857vw; */
+        margin: 0vw;
+        display: none;
+    }
+    .schedule-content{
+        width: 89.938vw;
+        height: 100%;
+        justify-items: center;
+    }
+    .calendar{
+        display: grid;
+        width: 85.938vw;
+        height: 25vw;
+        background-color: #0F0B0C;
+        border-radius: 15px;
+        margin: 0vw;
+        padding: 0vw 0vw;
+        justify-content: space-between;
+        justify-self: center;
+    }
+    .a1{
+        width: 90vw;
+        height: auto;
+    }
+    .calendar img{
+        width: 5.967vw;
+        height: 5.967vw;
+        margin: 5vw 0vw 0vw 8vw;
+    }
+    #day1{
+        width: 20vw;
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.2rem;
+        font-weight: 400;
+        margin: 0vw 0vw 0vw 5vw;
+        height: 10vw;
+    }
+    #sun{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 400;
+        margin: -17vw 23vw;
+        width: 60vw;
+        height: 6vw;
+    }
+    #innovation{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 400;
+        margin: -11vw 23vw;
+        width: 60vw;
+    }
+    /* innovation */
+    .innovation{
+        background-color: #FFF5D9;
+        width: 85.938vw;
+        /* height: 110vw; */
+        border-radius: 15px;
+        margin: 6.378vw 20.408vw ;
+        padding: 5vw;
+    }
+    .digital-innovation{
+        display: flow;
+        gap: 0vw;
+    }
+    .digital-innovation img{
+        width: 75.875vw;
+        height: 50.525vw;
+        margin: 0vw 0vw;
+    }
+    .innovate{
+        display: flow;
+        gap: 0vw;
+    }
+    .innovation-content{
+        margin: 0vw;
+        padding: 0vw 5vw;
+    }
+    #future{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 0.955rem;
+        font-weight: 500;
+        padding: 2vw 0vw 0vw 0vw;
+    }
+    #time{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 0.955rem;
+        font-weight: 500;
+    }
+    #make{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.815rem;
+        line-height: 6.378vw;
+        margin: 0vw;
+    }
+    #digital{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.7rem;
+        margin: 1vw 0vw;
+        color: #3F3C3D;
+        line-height: 160%;
+    }
+    /* Trends AI and machine learning  */
+    .Trends-ai-ml{
+        background-color: #FFF5D9;
+        width: 85.938vw;
+        /* height: 117vw; */
+        border-radius: 15px;
+        margin: 6.378vw 20.408vw ;
+        padding: 5vw;
+    }
+    .ml-image{
+        display: flow;
+        gap: 0vw;
+    }
+    .ml-image img{
+        width: 75.875vw;
+        height: 50.525vw;
+        margin: 0vw 0vw;
+    }
+    .ml{
+        display: flow;
+        gap: 0vw;
+    }
+    .ml-content{
+        margin: 0vw;
+        padding: 0vw 5vw;
+    }
+    #trends{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 0.925rem;
+        font-weight: 500;
+        padding: 2vw 0vw 0vw 0vw;
+    }
+    #time{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 0.955rem;
+        font-weight: 500;
+    }
+    #david{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.815rem;
+        line-height: 6.378vw;
+        margin: 0vw;
+    }
+    #ai-ml{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.7rem;
+        margin: 2vw 0vw;
+        color: #3F3C3D;
+        line-height: 160%;
+    }
+    /* lunch time */
+    .lunch-time{
+        background-color: #FFF5D9;
+        width: 85.938vw;
+        /* height: 23vw; */
+        border-radius: 15px;
+        margin: 6.378vw 20.408vw ;
+        padding: 5vw;
+    }
+    #lunch{
+        color: #0F0B0C;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 500;
+        margin: 0vw 0vw;
+        padding: 0vw;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    #timing{
+        color: #0F0B0C;
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 500;
+        margin: 0vw 0vw;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    /* Digital marketing */
+    .digital-marketing{
+        background-color: #FFF5D9;
+        width: 85.938vw;
+        /* height: 112vw; */
+        border-radius: 15px;
+        margin: 6.378vw 20.408vw ;
+        padding: 5vw;
+    }
+    .dg-image{
+        display: flow;
+        gap: 0vw;
+    }
+    .dg-image img{
+        width: 75.875vw;
+        height: 50.525vw;
+        margin: 0vw 0vw;
+    }
+    .dg{
+        display: flow;
+        gap: 0vw;
+    }
+    .dg-content{
+        margin: 0vw;
+        padding: 0vw 5vw;
+    }
+    #marketing{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 0.955rem;
+        font-weight: 500;
+        padding: 2vw 0vw 0vw 0vw;
+    }
+    #market-time{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 0.955rem;
+        font-weight: 500;
+    }
+    #jenifer{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.815rem;
+        line-height: 6.378vw;
+        margin: 0vw;
+    }
+    #dgmk{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.7rem;
+        margin: 2vw 0vw;
+        color: #3F3C3D;
+        line-height: 160%;
+    }
+    /* Introduction to blockchain */
+    .intro-to-blockchain{
+        background-color: #FFF5D9;
+        width: 85.938vw;
+        /* height: 114vw; */
+        border-radius: 15px;
+        margin: 6.378vw 20.408vw ;
+        padding: 5vw;
+    }
+    .bk-image{
+        display: flow;
+        gap: 0vw;
+    }
+    .bk-image img{
+        width: 75.875vw;
+        height: 50.525vw;
+        margin: 0vw 0vw;
+    }
+    .bk{
+        display: flow;
+        gap: 0vw;
+    }
+    .bk-content{
+        margin: 0vw;
+        padding: 0vw 5vw;
+    }
+    #blockchain{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.1rem;
+        font-weight: 500;
+        padding: 2vw 0vw 0vw 0vw;
+    }
+    #blockchain-time{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1rem;
+        font-weight: 500;
+    }
+    #emily{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.815rem;
+        line-height: 6.378vw;
+        margin: 0vw;
+    }
+    #bkcn{
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.755rem;
+        margin: 2vw 0vw;
+        color: #3F3C3D;
+        line-height: 160%;
+    }
+    /* See all schedule */
+    .see-all{
+        margin: 0vw 0vw 14.204vw 0vw;
+        width: 30.396vw;
+        height: 2.813vw;
+    }
+    #see-all{
+        background-color: #7A38FC;
+        color: white;
+        height: 12.213vw;
+        width: 35vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 4.061vw;
+    }
+    #see-all:hover{
+        color: #7A38FC;
+        background-color: white;
+    }
+    /* Section 7 */
+    .Monk-Events{
+        background-color: #FFF5D9;
+        width: 100%;
+        height: 100%;
+        margin: 0vw 0vw 0vw 0vw;
+        padding: 7vw 5vw;
+    }
+    .me-content{
+        display: flex;
+        padding: 0vw;
+        gap: 0vw;
+    }
+    #me{
+        font-family: 'Clash Display', sans-serif;
+        font-size: 1.2rem;
+        font-weight: 550;
+        line-height: 150%;
+        letter-spacing: 2%;
+        width: 95vw;
+    }
+    #insta{
+        border-radius: 10px;
+        background-color: #FFF5D9;
+        width: 30vw;
+        height: 8.813vw;
+        color: black;
+        font-family: 'Manrope', sans-serif;
+        font-weight: 600;
+        margin: 0vw;
+        border: 1px solid #0F0B0C;
+        font-size: 0.6rem;
+        cursor: pointer;
+    }
+    #insta:hover{
+        color: white;
+        background-color: black;
+    }
+    .me-image{
+        margin: 0vw;
+        width: 100%;
+        height: auto;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-content: none;
+        padding: 5vw 0vw;
+        gap: 4vw;
+    }
+    #reel1{
+        width: 42.063vw;
+        height: 50.417vw;
+        margin: 0vw;
+    }
+    #reel2{
+        width: 42.063vw;
+        height: 50.417vw;
+        margin: 0vw;
+    }
+    #reel3{
+        width: 42.063vw;
+        height: 50.417vw;
+        margin: 0vw;
+    }
+    #reel4{
+        width: 42.063vw;
+        height: 50.417vw;
+        margin: 0vw;
+    }
+    /* Section 8 */
+    .check-our-gallery{
+        width: 100%;
+        height: 100%;
+        padding: 7vw 0vw;
+    }
+    #check{
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        font-size: 1.6rem;
+        text-align: center;
+    }
+    #team{
+        font-family: 'Manrope', sans-serif;
+        font-size: 1rem;
+        margin: 2.551vw;
+        line-height: 160%;
+        color: #3F3C3D;
+        text-align: center;
+    }
+    .gallery-img{
+        width: 100%;
+        height: 51.771vw;
+        padding: 0vw 2.5vw;
+        display: flex;
+        justify-content: space-between;
+    }
+    #Frame1{
+        width: 22.63vw;
+        height: 90.771vw;
+        margin: 0vw;
+        padding: 0vw;
+    }
+    #Frame2{
+        width: 22.63vw;
+        height: 83.135vw;
+        margin: 0vw 0vw;
+        padding: 0vw;
+    }
+    #Frame3{
+        width: 22.63vw;
+        height: 90.771vw;
+        margin: 0vw 0vw;
+        padding: 0vw;
+    }
+    #Frame4{
+        width: 22.63vw;
+        height: 85.854vw;
+        margin: 0vw 0vw;
+        padding: 0vw;
+    }
+    #view-all-gallery{
+        background-color: #7A38FC;
+        color: white;
+        height: 12.813vw;
+        width: 35vw;
+        border: 1px solid #7A38FC;
+        border-radius: 10px;
+        margin: 45vw 0vw 0vw 0vw;
+        font-size: 0.9rem;
+        font-weight: 500;
+        line-height: 160%;
+        cursor: pointer;
+    }
+    .viewallgallery{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    #view-all-gallery:hover{
+        color: #7A38FC;
+        background-color: white;
+    }
+    /* Section 9 */
+    .tech-achievement{
+        width: 100%;
+        height: 100%;
+        margin: 0vw 0vw;
+        padding: 2.5vw;
+    }
+    .ta{
+        width: 95vw;
+        height: 100%;
+        position: relative;
+        background: url(../img/bg2.png) center / cover no-repeat;
+        border-radius: 8px;
+        margin: 0vw;
+        padding: 5vw 5vw;
+        display: flex;
+    }
+    .tech{
+        display: grid;
+        gap: 2vw;
+    }
+    #join{
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        font-size: 1.9rem;
+        color: white;
+        margin: 0vw;
+        line-height: 110%;
+        letter-spacing: 2%;
+        text-align: center;
+    }
+    #achieve{
+        color: white;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.885rem;
+        line-height: 160%;
+        margin: 0vw;
+        color: #DBDADB;
+        align-content: center;
+        text-align: center;
+    }
+    #buy-tickets{
+        background-color: #ceb56a31;
+        color: #FEBF00;
+        height: 8.9vw;
+        width: 30.883vw;
+        border: 1px solid #FEBF00;
+        border-radius: 8px;
+        font-size: 1rem;
+        font-weight: 500;
+        line-height: 160%;
+        margin: 0vw ;
+        align-items: center;
+        display: grid;
+        /* align-content: center; */
+        justify-self: center;
+    }
+    .ta img{
+        width: 22.521vw;
+        height: 38.479vw;
+        position: absolute;
+        margin: 0vw;
+        display: none;
+    }
+    /* footer */
+    .footer{
+        position: relative;
+        overflow: hidden;
+        background: url(../img/bg3.png) center / cover no-repeat;
+        height: 100%;
+        margin: 0vw 0vw 0vw 0vw;
+        padding: 5vw 0vw 30vw;
+    }
+    .footer-content{
+        text-align: center;
+        padding: 2vw;
+    }
+    .bg-shape img{
+        margin-top: 38.265vw;
+        width: 90%;
+        display: none;
+    }
+    #news{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        font-size: 1.855rem;
+        line-height: 110%;
+        letter-spacing: 2%;
+        margin: 3.102vw;
+    }
+    #info{
+        color: #DBDADB;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.815rem;
+        line-height: 160%;
+        margin: 4.551vw 0vw;
+    }
+    .email-button{
+        margin: 9vw 0vw;
+    }
+    #email{
+        width: 58.521vw;
+        height: 10.817vw;
+        border-radius: 8px;
+        border: 1px solid white;
+    }
+    #subscribe{
+        width: 24.463vw;
+        height: 10.813vw;
+        background-color: #7A38FC;
+        color: white;
+        border-radius: 8px;
+        border: 1px solid #7A38FC;
+        margin: 0vw 0vw 0vw 4vw;
+        cursor: pointer;
+    }
+    #subscribe:hover{
+        color: #7A38FC;
+        background-color: white;
+    }
+    .eventive{
+        display: flow;
+        margin: 0vw;
+        gap: 0vw;
+        text-align: center;
+    }
+    #event{
+        color: white;
+        font-family: 'Clash Display', sans-serif;
+        font-weight: 600;
+        line-height: 110%;
+        letter-spacing: -1%;
+        font-size: 1.3rem;
+        margin: 0vw;
+    }
+    .events{
+        display: grid;
+        margin: 5vw 0vw;
+        gap: 0vw;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        width: 90vw;
+        justify-items: center;
+        height: 20vw;
+    }
+    .events a{
+        color: white;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.825rem;
+        line-height: 160%;
+        text-decoration: underline;
+    }
+    .events a:hover{
+        color: blue;
+    }
+    .icons{
+        display: flex;
+        gap: 5vw;
+        margin: 0vw 0vw 0vw 4vw;
+        justify-content: center;
+    }
+    .icons img{
+        width: 15vw;
+        height: 10vw;
+        border-radius: 30px;
+        cursor: pointer;
+    }
+    .icons img:hover{
+        background-color: #7A38FC;
+    }
+    #line img{
+        width: 90.938vw;
+        height: 0.25vw;
+        margin-left: 50px;
+        margin-top: 15px;
+        display: none;
+    }
+    .copyright{
+        display: flow;
+        margin: 0vw;
+        gap: 0vw;
+    }
+    #copy{
+        color: #DBDADB;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.755rem;
+        line-height: 160%;
+        margin: 20vw 0vw;
+        text-align: center;
+        width: 90vw;
+    }
+    .links{
+        display: flex;
+        gap: 0vw;
+        margin: -39vw 6vw;
+        justify-content: space-between;
+    }
+    a{
+        color: white;
+        text-decoration: underline;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.825rem;
+        line-height: 160%;
+    }
+}
