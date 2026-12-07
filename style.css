@@ -22,7 +22,7 @@
 }
 #Monks{
     width: 15vw;
-    height: 10vw;
+    height: auto;
 }
 .nav-logo {
     display: flex;
@@ -44,6 +44,7 @@
     align-items: center;
     gap: 2.813rem;
     height: 100%;
+    list-style: none;
 }
 .nav-links a {
     display: flex;
@@ -78,12 +79,12 @@
     width: 100vw;
     margin: 0vw 0vw;
     height: 100%;
-    padding: 0vw 8vw 5vw 8vw;
+    padding: 0vw 4vw 5vw 4vw;
 }
 .left-card{
     justify-content: center;
     align-items: center;
-    margin: 14vw 0vw 0vw 0vw;
+    margin: 0vw 0vw 0vw 0vw;
     width: auto;
     height: 100%;
     display: grid;
@@ -148,7 +149,7 @@
 .right-card img{
     width: 100%;
     height: 100%;
-    margin: 7vw 0vw 0vw 0vw;
+    margin: 0vw 0vw 0vw 0vw;
 }
 .vector01{
     margin: 0vw;
@@ -365,6 +366,89 @@
     width: 22.25vw;
     height: 43.031vw;
     margin: 7vw 9vw;
+}
+/* Top Events */
+.top_events{
+    width: 100%;
+    height: auto;
+    padding: 5vw 0vw;
+}
+.title_topevents{
+    width: 100%;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    gap: 4vw;
+}
+.Topevents{
+    justify-content: center;
+    align-items: center;
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+    line-height: 40%;
+    text-align: center;
+}
+.Popular_events{
+    font-family: 'Clash Display', sans-serif;
+    font-weight: bold;
+    font-size: 3rem;
+    line-height: 63%;
+    align-items: center;
+    text-align: center;
+}
+.events_photos{
+    position: relative;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    padding: 5vw 0vw 0vw 0vw;
+}
+.pic1 img{
+    width: 15vw;
+    height: 19vw;
+}
+.pic2 img{
+    width: 15vw;
+    height: 23vw;
+}
+.pic3 img{
+    width: 15vw;
+    height: auto;
+}
+.pic4 img{
+    width: 15vw;
+    height: 23vw;
+}
+.pic5 img{
+    width: 15vw;
+    height: 19vw;
+}
+.pic1 {
+    z-index: 1;
+    transform: translateX(90px);
+    align-content: center;
+}
+.pic2 {
+    z-index: 2;
+    transform: translateX(40px);
+    align-content: center;
+}
+.pic3 {
+    z-index: 3;
+    transform: translateX(0);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+    border-radius: 100px;
+}
+.pic4 {
+    z-index: 2;
+    transform: translateX(-30px);
+    align-content: center;
+}
+.pic5 {
+    z-index: 1;
+    transform: translateX(-70px);
+    align-content: center;
 }
 /* section5 */
 .meet-the-speakers{
@@ -1145,7 +1229,7 @@ a{
     .parts{
         display: flex;
         width: 90vw;
-        margin: 12vw 0vw 0vw 7vw;
+        margin: 2vw 0vw 0vw 4vw;
         height: 100%;
         padding: 0vw 4vw 0vw 0vw;
         gap: 0vw;
@@ -1449,6 +1533,90 @@ a{
         width: 22.25vw;
         height: 43.031vw;
         margin: 41vw 0vw 0vw 0vw;
+    }
+
+    /* Top Events */
+    .top_events{
+        width: 100%;
+        height: auto;
+        padding: 5vw 0vw;
+    }
+    .title_topevents{
+        width: 100%;
+        height: auto;
+        justify-content: center;
+        align-items: center;
+        display: grid;
+        gap: 4vw;
+    }
+    .Topevents{
+        justify-content: center;
+        align-items: center;
+        font-family: 'Manrope', sans-serif;
+        font-size: 1rem;
+        line-height: 40%;
+        text-align: center;
+    }
+    .Popular_events{
+        font-family: 'Clash Display', sans-serif;
+        font-weight: bold;
+        font-size: 2.5rem;
+        line-height: 63%;
+        align-items: center;
+        text-align: center;
+    }
+    .events_photos{
+        position: relative;
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        padding: 5vw 0vw 0vw 0vw;
+    }
+    .pic1 img{
+        width: 18vw;
+        height: 20vw;
+    }
+    .pic2 img{
+        width: 18vw;
+        height: 26vw;
+    }
+    .pic3 img{
+        width: 18vw;
+        height: auto;
+    }
+    .pic4 img{
+        width: 18vw;
+        height: 26vw;
+    }
+    .pic5 img{
+        width: 18vw;
+        height: 20vw;
+    }
+    .pic1 {
+        z-index: 1;
+        transform: translateX(90px);
+        align-content: center;
+    }
+    .pic2 {
+        z-index: 2;
+        transform: translateX(40px);
+        align-content: center;
+    }
+    .pic3 {
+        z-index: 3;
+        transform: translateX(0);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+        border-radius: 100px;
+    }
+    .pic4 {
+        z-index: 2;
+        transform: translateX(-30px);
+        align-content: center;
+    }
+    .pic5 {
+        z-index: 1;
+        transform: translateX(-70px);
+        align-content: center;
     }
     /* section5 */
     .meet-the-speakers{
@@ -2248,7 +2416,7 @@ a{
         width: 100%;
         /* margin: 10vw 0vw 0vw 4vw; */
         height: 100%;
-        padding: 9vw 4vw 0vw 4vw;
+        padding: 0vw 4vw 0vw 4vw;
     }
     .left-card{
         justify-content: center;
@@ -2580,6 +2748,91 @@ a{
         height: 48.031vw;
         margin: 27.5vw 12vw;
     }
+
+    /* Top Events */
+    .top_events{
+        width: 100%;
+        height: auto;
+        padding: 5vw 0vw;
+    }
+    .title_topevents{
+        width: 100%;
+        height: auto;
+        justify-content: center;
+        align-items: center;
+        display: grid;
+        gap: 4vw;
+    }
+    .Topevents{
+        justify-content: center;
+        align-items: center;
+        font-family: 'Manrope', sans-serif;
+        font-size: 1rem;
+        line-height: 40%;
+        text-align: center;
+    }
+    .Popular_events{
+        font-family: 'Clash Display', sans-serif;
+        font-weight: bold;
+        font-size: 2.2rem;
+        line-height: 63%;
+        align-items: center;
+        text-align: center;
+    }
+    .events_photos{
+        position: relative;
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        padding: 5vw 0vw 0vw 0vw;
+    }
+    .pic1 img{
+        width: 20vw;
+        height: 22vw;
+    }
+    .pic2 img{
+        width: 20vw;
+        height: 28vw;
+    }
+    .pic3 img{
+        width: 20vw;
+        height: auto;
+    }
+    .pic4 img{
+        width: 20vw;
+        height: 28vw;
+    }
+    .pic5 img{
+        width: 20vw;
+        height: 22vw;
+    }
+    .pic1 {
+        z-index: 1;
+        transform: translateX(90px);
+        align-content: center;
+    }
+    .pic2 {
+        z-index: 2;
+        transform: translateX(40px);
+        align-content: center;
+    }
+    .pic3 {
+        z-index: 3;
+        transform: translateX(0);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+        border-radius: 100px;
+    }
+    .pic4 {
+        z-index: 2;
+        transform: translateX(-30px);
+        align-content: center;
+    }
+    .pic5 {
+        z-index: 1;
+        transform: translateX(-70px);
+        align-content: center;
+    }
+
     /* section5 */
     .meet-the-speakers{
         background-color: #FFF5D9;
@@ -3346,7 +3599,7 @@ a{
     }
     #Monks{
         width: 23.824vw;
-        height: 3.353vw;
+        height: 7.353vw;
     }
     .nav-links {
         display: flex;
@@ -3384,7 +3637,7 @@ a{
     .parts{
         display: flow-root;
         width: 100%;
-        margin: 12vw 0vw 0vw 4vw;
+        margin: 1vw 0vw 0vw 4vw;
         height: 100%;
         padding: 0vw;
     }
@@ -3728,6 +3981,90 @@ a{
         width: 25.25vw;
         height: 55.031vw;
         margin: 0vw 0vw 0vw 60vw;
+    }
+
+    /* Top Events */
+    .top_events{
+        width: 100%;
+        height: auto;
+        padding: 5vw 0vw;
+    }
+    .title_topevents{
+        width: 100%;
+        height: auto;
+        justify-content: center;
+        align-items: center;
+        display: grid;
+        gap: 6vw;
+    }
+    .Topevents{
+        justify-content: center;
+        align-items: center;
+        font-family: 'Manrope', sans-serif;
+        font-size: 0.8rem;
+        line-height: 40%;
+        text-align: center;
+    }
+    .Popular_events{
+        font-family: 'Clash Display', sans-serif;
+        font-weight: bold;
+        font-size: 1.2rem;
+        line-height: 63%;
+        align-items: center;
+        text-align: center;
+    }
+    .events_photos{
+        position: relative;
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        padding: 5vw 0vw 0vw 0vw;
+    }
+    .pic1 img{
+        width: 20vw;
+        height: 28vw;
+    }
+    .pic2 img{
+        width: 20vw;
+        height: 39vw;
+    }
+    .pic3 img{
+        width: 28vw;
+        height: auto;
+    }
+    .pic4 img{
+        width: 20vw;
+        height: 39vw;
+    }
+    .pic5 img{
+        width: 20vw;
+        height: 28vw;
+    }
+    .pic1 {
+        z-index: 1;
+        transform: translateX(50px);
+        align-content: center;
+    }
+    .pic2 {
+        z-index: 2;
+        transform: translateX(20px);
+        align-content: center;
+    }
+    .pic3 {
+        z-index: 3;
+        transform: translateX(0);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+        border-radius: 100px;
+    }
+    .pic4 {
+        z-index: 2;
+        transform: translateX(-20px);
+        align-content: center;
+    }
+    .pic5 {
+        z-index: 1;
+        transform: translateX(-50px);
+        align-content: center;
     }
     /* section5 */
     .meet-the-speakers{
@@ -4493,5 +4830,158 @@ a{
         font-family: 'Manrope', sans-serif;
         font-size: 0.825rem;
         line-height: 160%;
+    }
+}
+
+
+/* ============ HEADER ============ */
+.navbar {
+    position: relative;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 4vw 4vw;
+    height:auto;
+}
+
+.nav-logo img {
+    display: block;
+    width: 10vw;
+    min-width: 110px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 3vw;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 3vw;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    transition: opacity 0.3s;
+    text-decoration: underline;
+}
+
+.nav-links a:hover { opacity: 1; }
+.nav-links a.active { color: #2f4a57; }
+
+.getstarted {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+}
+
+.btn {
+    width: 10vw;
+    height: 3vw;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+/* toggle button (hidden on desktop) */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 25px;
+    height: 22px;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    z-index: 101;
+}
+
+.hamburger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: #fff;
+    border-radius: 3px;
+    transition: transform 0.3s, opacity 0.3s;
+}
+
+.hamburger.is-active span:nth-child(1) { transform: translateY(9.5px) rotate(45deg); }
+.hamburger.is-active span:nth-child(2) { opacity: 0; }
+.hamburger.is-active span:nth-child(3) { transform: translateY(-9.5px) rotate(-45deg); }
+
+/* tablet */
+@media (max-width: 1024px) {
+    .nav-links a { 
+        font-size: 1rem;
+        text-decoration: underline; }
+    .nav-links, .nav { 
+        gap: 2vw;
+        height: auto;
+        width: auto;
+        align-items: end; }
+}
+
+/* mobile */
+@media (max-width: 767px) {
+    .navbar { padding: 12px 5vw; }
+    .nav-logo img { width: 30vw; }
+
+    .hamburger { display: flex; }
+
+    .nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 10px 5vw 20px;
+        background: #FFF5D9;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-15px);
+        transition: opacity 0.3s, transform 0.3s, visibility 0.3s;
+    }
+
+    .nav.is-open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        width: 100%;
+    }
+
+    .nav-links li {
+        width: 100%;
+        border-bottom: 1px solid grey;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 14px 0;
+        font-size: 1rem;
+    }
+
+    .nav-links a.active { color: #4CAAB8; }
+
+    .getstarted {
+        margin-top: 16px;
+        gap: 16px;
     }
 }
