@@ -5,26 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://fonts.cdnfonts.com/css/clash-display" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../css/style.css">
     <title>Monk Events</title>
 </head>
 <body>
     <section class="header">
-        <nav class="navbar">
+        <header class="navbar">
             <a href="#" class="nav-logo">
                 <img src="https://travelontips.co.in/wp-content/uploads/2026/12/MonkEvents.svg" id="Monks">
             </a>
-            <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#speakers">Speakers</a>
-                <a href="#gallery">Gallery</a>
-                <a href="#contacts">Contacts</a>
-            </div>
-            <div class="getstarted">
-                <button class="btn">Get Started</button>
-            </div>
-        </nav>
+            <!-- Hamburger Button -->
+             <button class="hamburger" id="hamburger-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+                <span></span>
+                <span></span>
+                <span></span>
+             </button>
+
+             <!-- Navigation -->
+            <nav class="nav" id="nav">
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Speakers</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Contacts</a></li>
+                </ul>
+                <div class="getstarted">
+                    <button class="btn">Get Started</button>
+                </div>
+            </nav>
+        </header>
         <div class="parts">
             <div class="left-card">
                 <p class="titleh2">15-17 December National IT Hall</p>
@@ -80,13 +90,13 @@
         </div>
         <div class="photos">
             <div class="photo1">
-                <img src="/img/photo1.png">
+                <img src="../img/Photo1.png">
             </div>
             <div class="photo2">
-                <img src="/img/photo2.png">
+                <img src="../img/Photo2.png">
             </div>
             <div class="photo3">
-                <img src="/img/photo3.png">
+                <img src="../img/Photo3.png">
             </div>
         </div>
     </section>
@@ -125,6 +135,36 @@
         </div>
     </section>
     
+    <!-- Top Events -->
+     <section class="top_events">
+        <div class="title_topevents">
+            <div class="Topevents">
+                <p>Top Events</p>
+            </div>
+            <div class="Popular_events">
+                <h1>Popular Events</h1>
+            </div>
+        </div>
+        <div class="events_photos">
+            <div class="pic1">
+                <img src="../img/Reel1.png">
+            </div>
+            <div class="pic2">
+                <img src="../img/Reel2.png">
+            </div>
+            <div class="pic3">
+                <img src="../img/Reel3.png">
+            </div>
+            <div class="pic4">
+                <img src="../img/Reel2.png">
+            </div>
+            <div class="pic5">
+                <img src="../img/Reel1.png">
+            </div>
+        </div>
+     </section>
+
+
     <!-- meet the speakers -->
      <section class="meet-the-speakers">
         <div class="speakers">
@@ -223,7 +263,7 @@
              <div class="intro-to-blockchain">
                 <div class="bk-image">
                     <div class="a5">
-                        <img src="https://travelontips.co.in/wp-content/uploads/2026/12/P4.svg">
+                        <img src="../img/P4.svg">
                     </div>
                     <div class="bk-content">
                         <div class="bk">
@@ -332,7 +372,7 @@
                     <a href="#">Privacy Policy</a>
                 </div>
             </div>
-        </section>
+        </section> 
 
          <script>
             const form = document.getElementById("form");
@@ -379,5 +419,6 @@
         document.getElementById("copyright-year").textContent =
         new Date().getFullYear();
     </script>
+    <script src="script.js"></script>
 </body>
 </html>
