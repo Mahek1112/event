@@ -4976,8 +4976,13 @@ a{
         display: block;
         padding: 14px 0;
         font-size: 1rem;
+        color: black;
     }
 
+    .nav-links a:hover {
+    opacity: 1;
+    color: black;
+}
     .nav-links a.active { color: #4CAAB8; }
 
     .getstarted {
@@ -4985,3 +4990,6 @@ a{
         gap: 16px;
     }
 }
+
+
+
